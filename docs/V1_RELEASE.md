@@ -20,7 +20,7 @@ The earlier October 19 release notes below are historical; their test counts and
 
 ---
 
-Release pass completed October 19, 2026 in `C:\Users\tonis\Documents\ash`.
+Release pass completed October 19, 2026 in the repository root.
 
 This milestone packages the existing local assistant for use. It does not certify every generated answer as correct or claim that the model's factual limitations have been solved.
 

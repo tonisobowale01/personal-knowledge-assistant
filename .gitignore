@@ -4,16 +4,52 @@ venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+build/
+dist/
+node_modules/
 
 # Local environment settings; a documented example can be committed
 .env
 .env.*
 !.env.example
+!.env.sample
+!.env.template
+
+# Local credentials and private signing/authentication material
+/.aws/
+/.azure/
+/.gcloud/
+/.ssh/
+/.netrc
+/.pypirc
+/credentials.json
+/credentials.local.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
 
 # Saved chats and SQLite sidecar files
 /chat_history.db
 /chat_history.db-*
 /chat_history.db.*
+# Local SQLite databases and sidecars, including ad-hoc development copies
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
 
 # Live and experimental vector indexes
 /chroma_db/
@@ -21,21 +57,41 @@ __pycache__/
 
 # Local service logs, process IDs and live-check output
 /.run/
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+
+# Machine/editor state; keep portable public recommendations/templates
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
 
 # Personal notes; keep the empty folder placeholder
 /data/notes/*
 !/data/notes/.gitkeep
+/data/extracted/
+/data/uploads/
+/data/previews/
 
 # Generated root-level experiment output (may contain note/chat excerpts).
 # These rules do not exclude fixtures in tests/ or metadata in benchmarks/.
 /answer_*.json
+/answer_*.jsonl
 /baseline_*.json
+/baseline_*.jsonl
 /chunking_*.json
 /compact_*.json
-/context_report.json
-/cpu_report.json
+/context_report*.json
+/cpu_report*.json
 /followup_check.json
 /retrieval_*.json
+/retrieval_*.jsonl
 /sjf_scope_before_reset.json
 /top_k_*.json
 

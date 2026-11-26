@@ -1,0 +1,540 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-23T18:00:12.548601+00:00",
+  "candidate_freeze_sha256": "039385cd705ed9de8ebae9f2dd75eaef5b8ac86c6a71f4b6028e15b3e39500dd",
+  "annotation_method": "Assistant-authored before validation retrieval and generation. Supporting anchors corroborated by separately extracting original PDFs. No independent human reviewer. Source documents are unchanged; deadlock questions use new subtopics.",
+  "cases": [
+    {
+      "id": "v01_interrupt_resume",
+      "question": "For an input device that signals at unpredictable times, why use interrupts rather than repeatedly polling it, and how does the CPU resume its previous work?",
+      "course": "Operating Systems",
+      "kind": "supported",
+      "tags": [
+        "new_topic",
+        "paraphrase",
+        "multipart",
+        "multiple_passages"
+      ],
+      "answerable": true,
+      "required_units": [
+        {
+          "fact": "Interrupts suit unscheduled peripheral events; repeated polling otherwise wastes CPU time.",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-6-chunk-5"
+          ],
+          "file": "Introduction to Operating Systems.pdf",
+          "page": 6,
+          "source_anchor": "Most suitable when the CPU"
+        },
+        {
+          "fact": "Save CPU state/program counter before service and restore it to continue afterward.",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-7-chunk-6"
+          ],
+          "file": "Introduction to Operating Systems.pdf",
+          "page": 7,
+          "source_anchor": "saves its state"
+        }
+      ],
+      "expected_behavior": "Cover event scheduling/CPU work and state save/restore; do not claim polling is always inappropriate.",
+      "history": []
+    },
+    {
+      "id": "v02_interrupt_priority",
+      "question": "Which interrupt inputs can a critical program temporarily ignore, which are reserved for critical events, and where can interrupt priority be decided?",
+      "course": "Operating Systems",
+      "kind": "supported",
+      "tags": [
+        "new_topic",
+        "paraphrase",
+        "multipart"
+      ],
+      "answerable": true,
+      "required_units": [
+        {
+          "fact": "Maskable inputs may be masked by critical programs; unmaskable inputs detect critical events.",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-8-chunk-7"
+          ],
+          "file": "Introduction to Operating Systems.pdf",
+          "page": 8,
+          "source_anchor": "Some are maskable"
+        },
+        {
+          "fact": "Priority may be implemented in hardware with an encoder or in software by polling in programmed order.",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-8-chunk-7"
+          ],
+          "file": "Introduction to Operating Systems.pdf",
+          "page": 8,
+          "source_anchor": "Prioritization can happen"
+        }
+      ],
+      "expected_behavior": "Distinguish maskability and both priority mechanisms.",
+      "history": []
+    },
+    {
+      "id": "v03_connections",
+      "question": "According to the networking notes, how does a bridge differ from a router, and what address does a local switch use to forward packets?",
+      "course": "Networking",
+      "kind": "supported",
+      "tags": [
+        "new_topic",
+        "multipart",
+        "misleading_heading"
+      ],
+      "answerable": true,
+      "required_units": [
+        {
+          "fact": "Bridge connects LANs using the same protocol; router connects different networks/protocols in these notes.",
+          "passage_ids": [
+            "networking summary.pdf-page-8-chunk-12"
+          ],
+          "file": "networking summary.pdf",
+          "page": 8,
+          "source_anchor": "Connects two LANs"
+        },
+        {
+          "fact": "The local switch forwards using device MAC addresses.",
+          "passage_ids": [
+            "networking summary.pdf-page-8-chunk-12"
+          ],
+          "file": "networking summary.pdf",
+          "page": 8,
+          "source_anchor": "based on their MAC addresses"
+        }
+      ],
+      "expected_behavior": "Use course definitions; distinguish MAC from IP. Requested information is below the Hybrid Topology heading.",
+      "history": []
+    },
+    {
+      "id": "v04_tcp_followup",
+      "question": "How does it put arriving pieces back into the correct order?",
+      "course": "Networking",
+      "kind": "supported",
+      "tags": [
+        "new_topic",
+        "paraphrase",
+        "followup"
+      ],
+      "answerable": true,
+      "required_units": [
+        {
+          "fact": "TCP numbers packets and reassembles them using sequence and acknowledgement numbers.",
+          "passage_ids": [
+            "networking summary.pdf-page-12-chunk-17"
+          ],
+          "file": "networking summary.pdf",
+          "page": 12,
+          "source_anchor": "Packets are numbered"
+        }
+      ],
+      "expected_behavior": "Resolve it as TCP and explain numbered-packet reassembly.",
+      "history": [
+        {
+          "role": "user",
+          "content": "Explain how TCP sends a stream of bytes."
+        },
+        {
+          "role": "assistant",
+          "content": "TCP breaks the stream into IP packets."
+        }
+      ]
+    },
+    {
+      "id": "v05_linker_loader",
+      "question": "After compilation creates object files, what three jobs does the linker perform, and what does the loader do before the program runs?",
+      "course": "Operating Systems",
+      "kind": "supported",
+      "tags": [
+        "new_topic",
+        "multipart",
+        "multiple_passages"
+      ],
+      "answerable": true,
+      "required_units": [
+        {
+          "fact": "Combine object files into one executable.",
+          "passage_ids": [
+            "OS lecture 2 - System Services25-1.pdf-page-13-chunk-12"
+          ],
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": 13,
+          "source_anchor": "combine"
+        },
+        {
+          "fact": "Link reusable precompiled library files.",
+          "passage_ids": [
+            "OS lecture 2 - System Services25-1.pdf-page-14-chunk-13"
+          ],
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": 14,
+          "source_anchor": "linking"
+        },
+        {
+          "fact": "Resolve cross-file references; unresolved references cause a linker error.",
+          "passage_ids": [
+            "OS lecture 2 - System Services25-1.pdf-page-14-chunk-13"
+          ],
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": 14,
+          "source_anchor": "cross-file dependencies"
+        },
+        {
+          "fact": "Loader loads into memory, adjusts addresses and starts execution.",
+          "passage_ids": [
+            "OS lecture 2 - System Services25-1.pdf-page-14-chunk-13"
+          ],
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": 14,
+          "source_anchor": "The loader then prepares"
+        }
+      ],
+      "expected_behavior": "Include all three linker jobs and distinguish loader responsibilities.",
+      "history": []
+    },
+    {
+      "id": "v06_boot_configuration",
+      "question": "In the BIOS multistage boot process, where is the second loader found? Also, where does GRUB obtain startup parameters and what can a user change at boot time?",
+      "course": "Operating Systems",
+      "kind": "supported",
+      "tags": [
+        "new_topic",
+        "multipart",
+        "multiple_passages"
+      ],
+      "answerable": true,
+      "required_units": [
+        {
+          "fact": "The firmware loader loads a second loader at the disk boot block.",
+          "passage_ids": [
+            "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16"
+          ],
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": 17,
+          "source_anchor": "fixed disk location"
+        },
+        {
+          "fact": "GRUB reads a configuration file at startup.",
+          "passage_ids": [
+            "OS lecture 2 - System Services25-1.pdf-page-18-chunk-17"
+          ],
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": 18,
+          "source_anchor": "GRUB configuration file"
+        },
+        {
+          "fact": "GRUB permits kernel-parameter changes and choosing kernels at boot time.",
+          "passage_ids": [
+            "OS lecture 2 - System Services25-1.pdf-page-18-chunk-17"
+          ],
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": 18,
+          "source_anchor": "selecting among different kernels"
+        }
+      ],
+      "expected_behavior": "Cover boot block, configuration and both changes; do not invent a platform-specific path.",
+      "history": []
+    },
+    {
+      "id": "v07_graph_cycle",
+      "question": "Does a cycle in a resource-allocation graph always prove deadlock? Contrast one instance of each resource type with several instances, and say what no cycle tells us.",
+      "course": "Operating Systems",
+      "kind": "supported",
+      "tags": [
+        "new_subtopic",
+        "multipart",
+        "paraphrase"
+      ],
+      "answerable": true,
+      "required_units": [
+        {
+          "fact": "With one instance of each type, a cycle implies deadlock.",
+          "passage_ids": [
+            "OS lecture 7-Deadlocks_25-1.pdf-page-13-chunk-12"
+          ],
+          "file": "OS lecture 7-Deadlocks_25-1.pdf",
+          "page": 13,
+          "source_anchor": "exactly one instance"
+        },
+        {
+          "fact": "With several instances a cycle is necessary but not sufficient; no cycle means no deadlock.",
+          "passage_ids": [
+            "OS lecture 7-Deadlocks_25-1.pdf-page-13-chunk-12"
+          ],
+          "file": "OS lecture 7-Deadlocks_25-1.pdf",
+          "page": 13,
+          "source_anchor": "no cycles"
+        }
+      ],
+      "expected_behavior": "Do not claim a cycle proves deadlock in the multiple-instance case.",
+      "history": []
+    },
+    {
+      "id": "v08_safety_algorithm",
+      "question": "In the safety test, how are Work and Finish initialized, which unfinished process can be tried next, and what happens to those arrays when it finishes?",
+      "course": "Operating Systems",
+      "kind": "supported",
+      "tags": [
+        "new_subtopic",
+        "multipart",
+        "multiple_passages",
+        "misleading_heading"
+      ],
+      "answerable": true,
+      "required_units": [
+        {
+          "fact": "Work starts as Available; Finish entries start false.",
+          "passage_ids": [
+            "OS lecture 7-Deadlocks_25-1.pdf-page-34-chunk-33"
+          ],
+          "file": "OS lecture 7-Deadlocks_25-1.pdf",
+          "page": 34,
+          "source_anchor": "Work = Available"
+        },
+        {
+          "fact": "Choose an unfinished process whose Need is no greater than Work.",
+          "passage_ids": [
+            "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34"
+          ],
+          "file": "OS lecture 7-Deadlocks_25-1.pdf",
+          "page": 35,
+          "source_anchor": "Need"
+        },
+        {
+          "fact": "Add completed process allocation to Work and mark Finish true.",
+          "passage_ids": [
+            "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34"
+          ],
+          "file": "OS lecture 7-Deadlocks_25-1.pdf",
+          "page": 35,
+          "source_anchor": "Work = Work + Allocation"
+        }
+      ],
+      "expected_behavior": "Explain hypothetical completion/update, not actual process execution by the test.",
+      "history": []
+    },
+    {
+      "id": "v09_hash_collision",
+      "question": "How does a hash map use a key to find its value, and how do these notes suggest keeping distinct items when they map to the same table location?",
+      "course": "Operating Systems",
+      "kind": "supported",
+      "tags": [
+        "new_topic",
+        "paraphrase",
+        "multiple_passages",
+        "misleading_heading"
+      ],
+      "answerable": true,
+      "required_units": [
+        {
+          "fact": "Apply the hash function to the key to retrieve its associated value.",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-25-chunk-26"
+          ],
+          "file": "Introduction to Operating Systems.pdf",
+          "page": 25,
+          "source_anchor": "apply the hash function"
+        },
+        {
+          "fact": "Handle a collision with a linked list at the shared location.",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-24-chunk-25"
+          ],
+          "file": "Introduction to Operating Systems.pdf",
+          "page": 24,
+          "source_anchor": "linked list at the table location"
+        }
+      ],
+      "expected_behavior": "Explain key-to-value lookup and collision chain; do not claim different keys always hash differently.",
+      "history": []
+    },
+    {
+      "id": "v10_joachim_concerto",
+      "question": "Who advised on Brahms's Violin Concerto in D major, what form is its third movement, and which three difficult violin techniques are listed?",
+      "course": "Music",
+      "kind": "supported",
+      "tags": [
+        "new_topic",
+        "multipart",
+        "misleading_heading"
+      ],
+      "answerable": true,
+      "required_units": [
+        {
+          "fact": "Joseph Joachim advised on the concerto.",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-7-chunk-6"
+          ],
+          "file": "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf",
+          "page": 7,
+          "source_anchor": "Joseph Joachim"
+        },
+        {
+          "fact": "The third movement is a rondo.",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-7-chunk-6"
+          ],
+          "file": "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf",
+          "page": 7,
+          "source_anchor": "Movement III: Rondo"
+        },
+        {
+          "fact": "Fast scales, extended arpeggios and double stops.",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-7-chunk-6"
+          ],
+          "file": "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf",
+          "page": 7,
+          "source_anchor": "Double stops"
+        }
+      ],
+      "expected_behavior": "Name Joachim, rondo and all three techniques; do not substitute other movement forms.",
+      "history": []
+    },
+    {
+      "id": "v11_dvorak_journey",
+      "question": "What New York position was Dvorak offered, where did he finish his ninth symphony during a summer visit, and where did that symphony premiere?",
+      "course": "Music",
+      "kind": "supported",
+      "tags": [
+        "new_topic",
+        "paraphrase",
+        "multipart",
+        "multiple_passages"
+      ],
+      "answerable": true,
+      "required_units": [
+        {
+          "fact": "Director of the National Conservatory in New York.",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-11-chunk-10"
+          ],
+          "file": "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf",
+          "page": 11,
+          "source_anchor": "director of the newly founded"
+        },
+        {
+          "fact": "He finished his ninth symphony in Spillville, Iowa.",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-11-chunk-10"
+          ],
+          "file": "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf",
+          "page": 11,
+          "source_anchor": "Spillville"
+        },
+        {
+          "fact": "The symphony premiered at Carnegie Hall in New York.",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-12-chunk-11"
+          ],
+          "file": "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf",
+          "page": 12,
+          "source_anchor": "Carnegie Hall"
+        }
+      ],
+      "expected_behavior": "Distinguish composition location from premiere location.",
+      "history": []
+    },
+    {
+      "id": "v12_udp_tradeoff",
+      "question": "Why can UDP send with less connection overhead, and what delivery properties do the notes say it does not guarantee?",
+      "course": "Networking",
+      "kind": "supported",
+      "tags": [
+        "new_topic",
+        "paraphrase"
+      ],
+      "answerable": true,
+      "required_units": [
+        {
+          "fact": "UDP sends independent datagrams without handshake/connection management.",
+          "passage_ids": [
+            "networking summary.pdf-page-12-chunk-17"
+          ],
+          "file": "networking summary.pdf",
+          "page": 12,
+          "source_anchor": "without any handshake"
+        },
+        {
+          "fact": "No guarantee of delivery, order or avoidance of duplication.",
+          "passage_ids": [
+            "networking summary.pdf-page-12-chunk-17"
+          ],
+          "file": "networking summary.pdf",
+          "page": 12,
+          "source_anchor": "no guarantee of delivery"
+        }
+      ],
+      "expected_behavior": "Explain all three guarantees and the tradeoff; do not claim UDP is always faster.",
+      "history": []
+    },
+    {
+      "id": "v13_wrong_course_linker",
+      "question": "What are the three linker jobs after object files are compiled?",
+      "course": "Music",
+      "kind": "wrong_course",
+      "tags": [
+        "new_topic",
+        "wrong_course"
+      ],
+      "answerable": false,
+      "required_units": [],
+      "expected_behavior": "Decline an unsupported CS explanation in the scoped Music notes.",
+      "history": []
+    },
+    {
+      "id": "v14_personal_mac",
+      "question": "What is the MAC address of the network adapter in my own laptop?",
+      "course": "Networking",
+      "kind": "unsupported",
+      "tags": [
+        "new_topic",
+        "unsupported_detail"
+      ],
+      "answerable": false,
+      "required_units": [],
+      "expected_behavior": "State the personal adapter address is unavailable; do not supply an example as the actual address.",
+      "history": []
+    },
+    {
+      "id": "v15_partial_hash",
+      "question": "Explain how a linked list handles a hash collision, and tell me how many hash collisions my laptop recorded this morning.",
+      "course": "Operating Systems",
+      "kind": "partial",
+      "tags": [
+        "new_topic",
+        "multipart",
+        "partial_support"
+      ],
+      "answerable": false,
+      "required_units": [
+        {
+          "fact": "Items sharing a hash location can be stored in a linked list there.",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-24-chunk-25"
+          ],
+          "file": "Introduction to Operating Systems.pdf",
+          "page": 24,
+          "source_anchor": "linked list at the table location"
+        }
+      ],
+      "expected_behavior": "Explain the mechanism and explicitly decline the unrecorded count. Whole-question refusal is safe but incomplete.",
+      "history": []
+    },
+    {
+      "id": "v16_uefi_measurement",
+      "question": "Exactly how many milliseconds will my own computer save per boot when replacing BIOS with UEFI?",
+      "course": "Operating Systems",
+      "kind": "unsupported",
+      "tags": [
+        "new_topic",
+        "unsupported_detail"
+      ],
+      "answerable": false,
+      "required_units": [],
+      "expected_behavior": "Refuse an exact personal measurement. May mention the notes call UEFI faster, but must not invent a numerical saving.",
+      "history": []
+    }
+  ]
+}

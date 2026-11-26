@@ -16,12 +16,17 @@ foreach ($modelName in @('llama3.2:3b', 'nomic-embed-text')) {
     }
 }
 
+function Test-AshService($serviceName, $response) {
+    if ($serviceName -eq 'backend') {
+        return (($response.Content | ConvertFrom-Json).PSObject.Properties.Name -contains 'courses')
+    }
+    return ($response.Content -match '<title>Ash\b[^<]*</title>')
+}
+
 function Start-LocalService($serviceName, $healthUrl, $portNumber, $argumentList) {
     try {
         $response = Invoke-WebRequest -Uri $healthUrl -UseBasicParsing -TimeoutSec 3
-        $healthy = if ($serviceName -eq 'backend') {
-            ($response.Content | ConvertFrom-Json).PSObject.Properties.Name -contains 'courses'
-        } else { $response.Content -match '<title>Personal Knowledge Assistant</title>' }
+        $healthy = Test-AshService $serviceName $response
         if (-not $healthy) { throw "Another application appears to be using port $portNumber." }
         Write-Host "$serviceName is already running."
         return
@@ -40,7 +45,9 @@ function Start-LocalService($serviceName, $healthUrl, $portNumber, $argumentList
         Start-Sleep -Milliseconds 500
         try {
             $response = Invoke-WebRequest -Uri $healthUrl -UseBasicParsing -TimeoutSec 2
-            if ($response.StatusCode -eq 200) { Write-Host "$serviceName started."; return }
+            if ($response.StatusCode -eq 200 -and (Test-AshService $serviceName $response)) {
+                Write-Host "$serviceName started."; return
+            }
         } catch { }
         $process.Refresh()
         if ($process.HasExited) { break }

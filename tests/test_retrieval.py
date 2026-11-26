@@ -1,5 +1,6 @@
 """Checks for the restored baseline, including parity with the original source."""
 import importlib.util
+import os
 import sys
 import unittest
 from pathlib import Path
@@ -18,6 +19,26 @@ def result(texts, distances):
 
 
 class Retrieval(unittest.TestCase):
+    def setUp(self):
+        # These existing tests describe the default policy, regardless of the caller's environment.
+        setting = patch.dict(os.environ, {'ASH_PASSAGE_SELECTOR': 'current'})
+        setting.start()
+        self.addCleanup(setting.stop)
+
+    def test_section_heading_after_course_prefix_is_not_discarded(self):
+        wanted = 'Course overview\nSession notes\nCategories of resource requests\nRead, create and release requests are supported.'
+        generic = 'Resource requests\nAn interface for applications.\nGeneral explanation.'
+        collection = Mock()
+        collection.query.return_value = result([wanted] + [generic] * 5, [.2,.3,.4,.5,.6,.7])
+        selected = retrieve('Which categories of resource requests are supported?', None, collection, lambda q:[1])
+        self.assertIn(wanted, [p['text'] for p in selected['passages']])
+        self.assertEqual(selected['passages'][0]['text'], wanted)
+
+    def test_heading_window_is_bounded_and_skips_non_text_lines(self):
+        from app.retrieval import heading_score
+        self.assertEqual(heading_score('123\n\nCourse\nSession\nResource categories\nOverview', 'Resource categories'), 2)
+        self.assertEqual(heading_score('Course\nSession\nOutline\nOverview\nResource categories', 'Resource categories'), 0)
+
     def test_single_raw_query_and_all_courses_has_no_filter(self):
         collection = Mock(); collection.query.return_value = result(['Evidence'], [.3])
         embed = Mock(return_value=[1])

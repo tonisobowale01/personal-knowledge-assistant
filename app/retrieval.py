@@ -1,10 +1,16 @@
 """One semantic search, then heading-aware selection of five full passages."""
 from time import perf_counter
+import logging
+import os
 import re
+
+logger = logging.getLogger("uvicorn.error")
 
 DEFAULT_DISTANCE_LIMIT = 1.1
 CANDIDATE_LIMIT = 20
 PASSAGE_LIMIT = 5
+BOUNDED_HEADING_BONUS = 0.20
+PASSAGE_SELECTORS = ('current', 'bounded_020')
 HEADING_STOP_WORDS = set('a an the what which who whom whose is are was were be been being do does did can could would should will may might to of for in on at by from with and or if then than that this these those how when where why it its he his she her they their we our you your'.split())
 
 
@@ -15,9 +21,32 @@ def heading_terms(text):
 
 
 def heading_score(text, query):
-    # Conservative, bounded heading hint; no topic-specific words or answer rules.
+    # Allow document/course prefixes before the actual section heading.
+    # Keep this bounded; it is a heading hint, not full-document keyword ranking.
     lines = [line for line in text.splitlines() if re.search(r'[^\W\d_]', line)]
-    return len(heading_terms('\n'.join(lines[:2])) & heading_terms(query))
+    return len(heading_terms('\n'.join(lines[:4])) & heading_terms(query))
+
+
+def passage_selector_setting():
+    """Read per request so tests/callers do not depend on import-time environment."""
+    selector = os.environ.get('ASH_PASSAGE_SELECTOR', 'current')
+    if selector not in PASSAGE_SELECTORS:
+        raise ValueError('ASH_PASSAGE_SELECTOR must be current or bounded_020')
+    return selector
+
+
+def select_passages(candidates, query, selector='current'):
+    """Keep the original gate and reuse the validated, fixed 0.20 selection rule."""
+    if selector not in PASSAGE_SELECTORS:
+        raise ValueError('Unknown passage selector: ' + selector)
+    if not candidates or not candidates[0]['distance'] <= DEFAULT_DISTANCE_LIMIT:
+        return []
+    if selector == 'current':
+        return sorted(candidates, key=lambda p: (-heading_score(p['text'], query), p['distance']))[:PASSAGE_LIMIT]
+    count = max(len(heading_terms(query)), 1)
+    return sorted(candidates, key=lambda p: (
+        p['distance'] - BOUNDED_HEADING_BONUS * min(heading_score(p['text'], query) / count, 1),
+        p['distance'], p['id']))[:PASSAGE_LIMIT]
 
 
 def history_text(history, question=None):
@@ -46,12 +75,18 @@ def retrieval_query(question, history=None):
 
 def retrieve(question, course, collection, embed, history=None):
     started = perf_counter()
+    selector = passage_selector_setting()
     query = retrieval_query(question, history)
-    options = dict(query_embeddings=[embed(query)], n_results=CANDIDATE_LIMIT,
+    embedding_started = perf_counter()
+    embedding = embed(query)
+    embedding_seconds = perf_counter() - embedding_started
+    options = dict(query_embeddings=[embedding], n_results=CANDIDATE_LIMIT,
                    include=['documents', 'metadatas', 'distances'])
     if course:
         options['where'] = {'course': course}
+    search_started = perf_counter()
     result = collection.query(**options)
+    search_seconds = perf_counter() - search_started
     docs = (result.get('documents') or [[]])[0]
     metadata = (result.get('metadatas') or [[]])[0]
     distances = (result.get('distances') or [[]])[0]
@@ -59,8 +94,9 @@ def retrieve(question, course, collection, embed, history=None):
     candidates = [dict(id=ids[i] if i < len(ids) else None, text=text,
                        metadata=meta or {}, distance=float(distance))
                   for i, (text, meta, distance) in enumerate(zip(docs, metadata, distances))]
-    # Preserve the original best-semantic-match gate. Only selection/order changes.
-    passages = sorted(candidates, key=lambda p: (-heading_score(p['text'], query), p['distance']))[:PASSAGE_LIMIT] \
-        if candidates and candidates[0]['distance'] <= DEFAULT_DISTANCE_LIMIT else []
+    passages = select_passages(candidates, query, selector)
+    seconds = perf_counter() - started
+    logger.info("Performance retrieval: embedding=%.3fs document_search=%.3fs total=%.3fs candidates=%d passages=%d",
+                embedding_seconds, search_seconds, seconds, len(candidates), len(passages))
     return dict(queries=[query], history_used=query != question, candidates=candidates, passages=passages,
-                seconds=perf_counter() - started, distance_limit=DEFAULT_DISTANCE_LIMIT)
+                seconds=seconds, distance_limit=DEFAULT_DISTANCE_LIMIT, selector=selector)

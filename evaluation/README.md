@@ -65,3 +65,24 @@ Review complete answers against the notes, including omissions and unsupported a
 Keep this summary and reference implementations in Git. Review fixtures and summaries for document-specific details before publishing. Do not commit raw traces, reference-text snapshots, uploaded PDFs, personal questions, model outputs copied from private notes, or absolute local paths without reviewing and redacting them. `evaluation/private/` is ignored for new raw outputs.
 
 A defensible project explanation is: “Evaluated a local RAG assistant on 20 development questions, reviewing source support and answer completeness while measuring retrieval and generation latency; identified synthesis errors despite relevant retrieval and CPU prompt-processing bottlenecks.” Add numerical findings only with their historical scope and review limits.
+
+## October 28 selector correction
+
+The [heading-prefix comparison](SELECTOR_PREFIX_CHECK.md) documents the system-call retrieval failure, 40-case evidence comparison, and two successful targeted answer checks. This is a separate focused check, not a replacement for the historical answer baseline.
+
+
+## November 23 current-pipeline baseline
+
+See [the current baseline](NOVEMBER_BASELINE.md) for the 10-case retrieval suite, two live answer checks, reproduction commands, and recommendations awaiting review.
+
+## November 23 evidence-rejection experiment
+
+The [48-case relevance-gate comparison](RELEVANCE_GATE_TRIAL.md) separates false acceptance from false rejection and corpus answerability from selected-evidence sufficiency. Course-relative checking is a candidate for further validation; lexical hard gates regressed deadlock and follow-up cases. No production change was applied.
+
+## November 23 passage-selection experiment
+
+Read the [beginner-friendly passage-selection report](PASSAGE_SELECTION_REPORT.md) for the 71-request comparison and recommendation. The [technical appendix](PASSAGE_SELECTION_APPENDIX.md) preserves configurations, limitations, raw-result pointers, and reproduction commands. A bounded heading bonus recovered the three known omissions without losing annotated completeness on this development set; independent confirmation and answer checks remain necessary before promotion. Production remains unchanged.
+
+## Frozen passage-selection validation
+
+The [new-question validation](PASSAGE_SELECTION_VALIDATION.md) compares frozen cap 0.20 with production on 16 separate requests and actual paired answers. Evidence coverage improved from 11/12 to 12/12; primary responses meeting all assistant-review criteria were 11/16 versus 13/16, with one candidate timeout and one completeness regression. A separate retry still omitted a supplied MAC-address fact. The [validation appendix](PASSAGE_SELECTION_VALIDATION_APPENDIX.md) preserves protocol, limitations, raw evidence and reproduction. Production remains unchanged pending focused reliability confirmation.

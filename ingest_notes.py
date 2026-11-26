@@ -11,10 +11,14 @@ collection = client.get_or_create_collection(name="test_notes")
 
 def ingest_file(file_path, course):
     documents = SimpleDirectoryReader(input_files=[str(file_path)], file_extractor={".pdf": PDFReader()}).load_data()
+    return ingest_documents(documents, Path(file_path).name, course)
+
+
+def ingest_documents(documents, file_name, course):
+    """Index already extracted documents without parsing or embedding a preview."""
     nodes = [node for document in documents for node in chunk_document(document)]
     if not nodes:
         raise ValueError("No extractable text found in this document")
-    file_name = Path(file_path).name
     existing = collection.get(where={"file_name": file_name}, include=[])["ids"]
     texts, embeddings, metadatas, ids = [], [], [], []
     # Finish extraction and all embedding calls before changing the existing index.

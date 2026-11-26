@@ -3,58 +3,58 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Ash — Your study desk</title>
+    <title>Ash - Your study desk</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <!-- Preserve live chat state when the local database changes. -->
   <body data-server-no-reload>
-    <div class="app" id="app" data-view="chat">
-      <header class="topbar">
-        <button
-          class="mobile-menu"
-          id="menuButton"
-          aria-label="Open recent chats"
-          aria-controls="chatSidebar"
-          aria-expanded="false"
-        ></button>
-        <div class="brand">
-          <span class="mark" aria-hidden="true"></span>
-          Ash
+    <div class="app" id="app" data-view="chat" data-inspector="closed" data-sidebar="closed">
+      <header class="topbar" id="workspaceHeader">
+        <div class="brand-group">
+          <button id="menuButton" class="mobile-menu" aria-label="Open workspace navigation" aria-controls="chatSidebar" aria-expanded="false">&#9776;</button>
+          <div class="brand"><svg class="book-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 8C11 5 6 5 3 6v19c5-1 9 0 13 3 4-3 8-4 13-3V6c-3-1-8-1-13 2Zm0 0v20"/></svg><span>Ash<span class="brand-caption">A personal knowledge workspace</span></span></div>
         </div>
-        <nav class="nav" aria-label="Workspace">
-          <button id="chatTab" aria-selected="true">Chat</button>
-          <button id="documentsTab" aria-selected="false">Documents</button>
-        </nav>
         <div class="course-control">
-          <span>Search in</span>
-          <select id="course" aria-label="Search course">
-            <option value="">All courses</option>
-          </select>
-          <details id="mobileScope" class="mobile-scope">
-            <summary id="scopeSummary">Search scope: All courses</summary>
-            <div
-              id="scopeOptions"
-              class="scope-options"
-              role="group"
-              aria-label="Search scope options"
-            ></div>
-          </details>
+          <label for="course">Search scope</label>
+          <select id="course" aria-describedby="scopeHint"><option value="">All courses</option></select>
+          <span id="scopeHint" class="sr-only">Applies to your questions. The Library lists all uploaded documents.</span>
         </div>
       </header>
       <div class="workspace">
-        <aside class="sidebar" id="chatSidebar" aria-label="Chats and uploads">
-          <button id="closeSidebar" class="close-sidebar" aria-label="Close recent chats">
-            Close
-          </button>
-          <button id="newChatButton" class="primary">New chat</button>
-          <h2 class="section-label">Recent chats</h2>
-          <p id="chatListStatus" class="list-status working" role="status">Loading your chats…</p>
+        <aside class="sidebar" id="chatSidebar" aria-label="Workspace navigation">
+          <button id="closeSidebar" class="close-sidebar">Close navigation</button>
+          <nav class="workspace-nav" aria-label="Workspace">
+            <button id="libraryNav" aria-current="false"><span class="nav-number">01</span> Library <span id="documentCount" class="nav-count"></span></button>
+            <button id="exploreNav" aria-current="page"><span class="nav-number">02</span> Explore</button>
+          </nav>
+          <div class="conversation-nav-heading"><h2>Conversations</h2><button id="refreshChats" aria-label="Refresh conversations" title="Refresh conversations">&#8635;</button></div>
+          <button id="newChatButton" class="new-conversation">+ New conversation</button>
+          <div class="chat-search-controls"><label class="sr-only" for="chatSearch">Search conversations by title</label><input id="chatSearch" type="search" placeholder="Find a conversation&hellip;" autocomplete="off" /><button id="clearChatSearch" type="button" hidden>Clear</button></div>
+          <p id="chatListStatus" class="list-status working" role="status">Loading conversations&hellip;</p>
           <div id="chatList" class="chat-list"></div>
+          <p class="sidebar-note">Your reading. Your questions.<br />Room to make connections.</p>
+        </aside>
+        <main class="conversation" id="conversationPanel">
+          <header class="conversation-heading"><p class="eyebrow">02 / Explore</p><h1 id="conversationTitle" tabindex="-1">Your study desk</h1><p>Think with your notes. Return to the source.</p></header>
+          <div class="thread" id="thread">
+            <section class="empty-study" aria-label="Start a conversation"><p class="eyebrow">From reading to understanding</p><h2>What would you like<br />to make sense of?</h2><p>Ask a question, connect an idea, or revisit something you read. Ash starts with the notes in your Library.</p><p class="empty-caption">Choose a course above to focus your questions.</p></section>
+            <div id="chat" role="log" aria-label="Conversation" aria-live="off"></div><div id="sources"></div>
+          </div>
+          <div class="composer-area"><div id="answer" role="status" aria-live="polite"></div><div class="composer"><label class="sr-only" for="question">Ask about your notes</label><input type="text" id="question" placeholder="Ask about your notes&hellip;" autocomplete="off" /><button id="askButton" class="primary" aria-label="Send question">Send <span aria-hidden="true">&#8599;</span></button><button id="stopButton" type="button" hidden>Stop generating</button></div><p class="composer-caption">Answers are a starting point. Verify important details in the sources.</p></div>
+        </main>
+        <main class="library" id="libraryPanel" aria-labelledby="libraryHeading" hidden>
+          <header class="library-heading"><div><p class="eyebrow">01 / Library</p><h1 id="libraryHeading" tabindex="-1">Your working library</h1><p>The material behind your questions.</p></div><button id="refreshDocuments">Refresh library</button></header>
+          <div class="library-layout"><section aria-labelledby="documentsHeading"><h2 id="documentsHeading" class="section-label">Uploaded documents</h2><p id="documentsStatus" class="list-status working" role="status">Loading your documents&hellip;</p><p id="documentActionStatus" role="status" aria-live="polite"></p><div id="documentsList"></div></section>
           <section class="upload" aria-labelledby="uploadHeading">
             <h2 id="uploadHeading">Upload notes</h2>
-            <div class="hint">PDF or text files</div>
-            <label class="sr-only" for="noteFile">Choose a document</label>
-            <input type="file" id="noteFile" accept=".pdf,.txt" />
+            <div id="fileHelp" class="hint">PDF or TXT · up to 20 MB</div>
+            <div class="file-picker">
+              <input type="file" id="noteFile" class="file-input" accept=".pdf,.txt" aria-describedby="fileHelp fileSelection" />
+              <label class="file-browse" for="noteFile">Browse files</label>
+              <div id="fileSelection" class="file-selection" role="status" aria-live="polite">
+                <span id="selectedFileName">No file selected</span>
+                <span id="selectedFileSize">Choose a document from your device.</span>
+              </div>
+            </div>
             <details class="upload-options" id="uploadOptions">
               <summary>Course &amp; upload</summary>
               <label class="sr-only" for="uploadCourse">Document course</label>
@@ -67,55 +67,56 @@
                 type="text"
                 id="newCourse"
                 placeholder="Enter new course name"
-                style="display: none"
+                hidden
               />
-              <button id="uploadButton" class="primary">Upload</button>
+              <section
+                id="extractionPreview"
+                class="extraction-preview"
+                hidden
+                aria-label="Extracted text preview"
+              >
+                <h3>Before you add this file</h3>
+                <p id="extractionSummary"></p>
+                <div id="extractionWarnings" class="extraction-warnings"></div>
+                <details open>
+                  <summary>Text preview</summary>
+                  <pre id="extractionText"></pre>
+                </details>
+                <p id="previewCaption" class="hint"></p>
+              </section>
+              <button id="uploadButton" class="primary">Check file</button>
             </details>
             <div id="uploadStatus" role="status" aria-live="polite"></div>
           </section>
-        </aside>
-        <main class="conversation" id="conversationPanel">
-          <header class="conversation-heading">
-            <h1>Your study desk</h1>
-            <p>Answers grounded in your notes.</p>
-          </header>
-          <div class="thread" id="thread">
-            <section class="empty-study" aria-label="Start a conversation">
-              <div class="empty-mark mark" aria-hidden="true"></div>
-              <h2>What are you studying today?</h2>
-              <p>
-                Ask a question about your notes. Choose a search scope above to focus on one course.
-              </p>
-              <p>New here? Open the sidebar to upload a PDF or text file.</p>
-            </section>
-            <div id="chat" role="log" aria-label="Conversation" aria-live="off"></div>
-            <div id="sources"></div>
-          </div>
-          <div id="answer" role="status" aria-live="polite"></div>
-          <div class="composer">
-            <label class="sr-only" for="question">Ask about your notes</label>
-            <input
-              type="text"
-              id="question"
-              placeholder="Ask about your notes…"
-              autocomplete="off"
-            />
-            <button id="askButton" class="primary" aria-label="Send question"></button>
           </div>
         </main>
-        <aside class="library" id="libraryPanel" aria-labelledby="libraryHeading">
-          <div class="library-heading">
-            <h2 id="libraryHeading">Your notes</h2>
-            <button id="refreshDocuments" aria-label="Refresh documents">Refresh</button>
-          </div>
-          <p class="hint">Your reading, ready to explore.</p>
-          <p id="documentsStatus" class="list-status working" role="status">
-            Loading your documents…
-          </p>
-          <div id="documentsList"></div>
+        <aside id="documentInspector" class="inspector" aria-labelledby="inspectorTitle" hidden>
+          <header class="inspector-heading"><p class="eyebrow">03 / Verify</p><button id="closeInspector" aria-label="Close document inspector">Close &#215;</button></header>
+          <h2 id="inspectorTitle" tabindex="-1">Original document</h2><p id="inspectorPage" class="inspector-meta"></p><div id="inspectorActions"></div><p id="inspectorStatus" class="hint" role="status"></p><iframe id="sourceFrame" title="Original document preview" referrerpolicy="no-referrer" src="about:blank" hidden></iframe>
         </aside>
       </div>
     </div>
+    <dialog id="deleteConversationDialog" class="confirmation-dialog" aria-modal="true" aria-labelledby="deleteConversationHeading" aria-describedby="deleteConversationName deleteConversationDescription">
+      <h2 id="deleteConversationHeading">Delete conversation?</h2>
+      <p id="deleteConversationName" class="confirmation-name"></p>
+      <p id="deleteConversationDescription">This conversation and all its messages will be permanently deleted. This cannot be undone.</p>
+      <div class="confirmation-actions">
+        <button id="cancelConversationDelete" type="button" autofocus>Cancel</button>
+        <button id="confirmConversationDelete" class="button-destructive" type="button">Delete conversation</button>
+      </div>
+    </dialog>
+    <dialog id="renameConversationDialog" class="confirmation-dialog" aria-modal="true" aria-labelledby="renameConversationHeading">
+      <form id="renameConversationForm" novalidate>
+        <h2 id="renameConversationHeading">Rename conversation</h2>
+        <label class="rename-title-label" for="renameConversationTitle">Conversation title</label>
+        <input id="renameConversationTitle" class="rename-title-input" type="text" required autocomplete="off" aria-describedby="renameConversationError" />
+        <p id="renameConversationError" class="rename-dialog-error" role="alert"></p>
+        <div class="confirmation-actions">
+          <button id="cancelConversationRename" type="button">Cancel</button>
+          <button id="saveConversationRename" class="primary" type="submit">Save changes</button>
+        </div>
+      </form>
+    </dialog>
     <script src="app.js" defer></script>
   </body>
 </html>

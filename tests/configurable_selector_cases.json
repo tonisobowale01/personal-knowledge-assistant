@@ -1,0 +1,2545 @@
+{
+  "provenance": "Derived from the completed passage-selection capture. Distances, IDs and heading-overlap scores are retained; note excerpts are replaced by query-overlap words and synthetic body text. These are portable ranking/source-coverage regressions, not an answer benchmark.",
+  "capture_sha256": "ca71a4fc3eaab8dadaae7c74bcf4226d84997c7bc18a9e2f88a0dd33c6e6fedb",
+  "cases": [
+    {
+      "id": "p_peer",
+      "question": "Can the same node request a service and also provide a service to another node?",
+      "course": "Operating Systems",
+      "history": [],
+      "resolved_query": "Can the same node request a service and also provide a service to another node?",
+      "candidates": [
+        {
+          "id": "Introduction to Operating Systems.pdf-page-14-chunk-15",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.9063475131988525,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "14"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-27-chunk-28",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.9105477929115295,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "course": "Operating Systems",
+            "page_label": "27"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11",
+          "text": "service\nSynthetic passage body.",
+          "distance": 0.9190530776977539,
+          "metadata": {
+            "page_label": "12",
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-14-chunk-14",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.9206119179725647,
+          "metadata": {
+            "page_label": "14",
+            "file_name": "Introduction to Operating Systems.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+          "text": "service\nSynthetic passage body.",
+          "distance": 0.9563806056976318,
+          "metadata": {
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "11"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+          "text": "service\nSynthetic passage body.",
+          "distance": 0.9749516248703003,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "10",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-3-chunk-2",
+          "text": "request\nSynthetic passage body.",
+          "distance": 0.977520227432251,
+          "metadata": {
+            "page_label": "3",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-6-chunk-5",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.9856781363487244,
+          "metadata": {
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "6"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-9-chunk-8",
+          "text": "service\nSynthetic passage body.",
+          "distance": 0.995121955871582,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "9",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-2-chunk-1",
+          "text": "service\nSynthetic passage body.",
+          "distance": 0.9960956573486328,
+          "metadata": {
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "2"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-13-chunk-13",
+          "text": "provide service\nSynthetic passage body.",
+          "distance": 0.9979571104049683,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "13",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3",
+          "text": "provide service\nSynthetic passage body.",
+          "distance": 0.9994373321533203,
+          "metadata": {
+            "page_label": "4",
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-19-chunk-20",
+          "text": "provide\nSynthetic passage body.",
+          "distance": 1.004465937614441,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "course": "Operating Systems",
+            "page_label": "19"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-15-chunk-16",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 1.0074596405029297,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "15",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 1.0095500946044922,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "page_label": "5"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-7-chunk-6",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 1.0252068042755127,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "7",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 1.0330301523208618,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "20",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28",
+          "text": "request\nSynthetic passage body.",
+          "distance": 1.037987232208252,
+          "metadata": {
+            "page_label": "29",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-13-chunk-12",
+          "text": "service\nSynthetic passage body.",
+          "distance": 1.0417454242706299,
+          "metadata": {
+            "page_label": "13",
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 1.048641324043274,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "2",
+            "course": "Operating Systems"
+          }
+        }
+      ],
+      "expected_ids": {
+        "current": [
+          "Introduction to Operating Systems.pdf-page-13-chunk-13",
+          "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3",
+          "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11",
+          "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+          "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9"
+        ],
+        "bounded_020": [
+          "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11",
+          "Introduction to Operating Systems.pdf-page-14-chunk-15",
+          "Introduction to Operating Systems.pdf-page-27-chunk-28",
+          "Introduction to Operating Systems.pdf-page-14-chunk-14",
+          "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10"
+        ]
+      },
+      "required_reference_groups": [
+        [
+          "Introduction to Operating Systems.pdf-page-27-chunk-28"
+        ]
+      ]
+    },
+    {
+      "id": "p_calls",
+      "question": "What categories of requests can a program make to the operating system?",
+      "course": "Operating Systems",
+      "history": [],
+      "resolved_query": "What categories of requests can a program make to the operating system?",
+      "candidates": [
+        {
+          "id": "Introduction to Operating Systems.pdf-page-19-chunk-20",
+          "text": "operating program system\nSynthetic passage body.",
+          "distance": 0.5100845098495483,
+          "metadata": {
+            "page_label": "19",
+            "course": "Operating Systems",
+            "file_name": "Introduction to Operating Systems.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4",
+          "text": "program system\nSynthetic passage body.",
+          "distance": 0.5986394882202148,
+          "metadata": {
+            "page_label": "5",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.6101638078689575,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "11",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.6157323122024536,
+          "metadata": {
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "12"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-2-chunk-1",
+          "text": "operating program system\nSynthetic passage body.",
+          "distance": 0.6253790855407715,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "2",
+            "file_name": "Introduction to Operating Systems.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.6361988186836243,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "page_label": "4"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-3-chunk-2",
+          "text": "operating program system\nSynthetic passage body.",
+          "distance": 0.6372703313827515,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "3",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-3-chunk-2",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.6462368369102478,
+          "metadata": {
+            "page_label": "3",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-17-chunk-18",
+          "text": "operating program system\nSynthetic passage body.",
+          "distance": 0.6589015126228333,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "17"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-9-chunk-8",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.6632067561149597,
+          "metadata": {
+            "page_label": "9",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.6632194519042969,
+          "metadata": {
+            "page_label": "10",
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-6-chunk-5",
+          "text": "program system\nSynthetic passage body.",
+          "distance": 0.6705433130264282,
+          "metadata": {
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "6"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-6-chunk-5",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.688440203666687,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "course": "Operating Systems",
+            "page_label": "6"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-11-chunk-10",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.6913955211639404,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "11",
+            "file_name": "Introduction to Operating Systems.pdf"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-11-chunk-11",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.6973690390586853,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "11"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-8-chunk-7",
+          "text": "operating program system\nSynthetic passage body.",
+          "distance": 0.7016487717628479,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "8",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-16-chunk-17",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.7148884534835815,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "16",
+            "file_name": "Introduction to Operating Systems.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.7188597917556763,
+          "metadata": {
+            "page_label": "8",
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-14-chunk-15",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.7204127311706543,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "14",
+            "file_name": "Introduction to Operating Systems.pdf"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-18-chunk-19",
+          "text": "operating system\nSynthetic passage body.",
+          "distance": 0.7279287576675415,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "18",
+            "course": "Operating Systems"
+          }
+        }
+      ],
+      "expected_ids": {
+        "current": [
+          "Introduction to Operating Systems.pdf-page-19-chunk-20",
+          "Introduction to Operating Systems.pdf-page-2-chunk-1",
+          "Introduction to Operating Systems.pdf-page-3-chunk-2",
+          "Introduction to Operating Systems.pdf-page-17-chunk-18",
+          "Introduction to Operating Systems.pdf-page-8-chunk-7"
+        ],
+        "bounded_020": [
+          "Introduction to Operating Systems.pdf-page-19-chunk-20",
+          "Introduction to Operating Systems.pdf-page-2-chunk-1",
+          "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4",
+          "Introduction to Operating Systems.pdf-page-3-chunk-2",
+          "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10"
+        ]
+      },
+      "required_reference_groups": [
+        [
+          "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+          "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+          "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11"
+        ]
+      ]
+    },
+    {
+      "id": "p_deadlock",
+      "question": "When can threads end up permanently waiting on resources held by each other?",
+      "course": "Operating Systems",
+      "history": [],
+      "resolved_query": "When can threads end up permanently waiting on resources held by each other?",
+      "candidates": [
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9",
+          "text": "resource thread\nSynthetic passage body.",
+          "distance": 0.5516021251678467,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "10",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.5627760291099548,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "21"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-3-chunk-2",
+          "text": "resource thread\nSynthetic passage body.",
+          "distance": 0.5653315186500549,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "3"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.6008351445198059,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "20",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.6307916045188904,
+          "metadata": {
+            "page_label": "22",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-4-chunk-3",
+          "text": "each resource thread\nSynthetic passage body.",
+          "distance": 0.6356523633003235,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "4"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-12-chunk-11",
+          "text": "resource\nSynthetic passage body.",
+          "distance": 0.6491665244102478,
+          "metadata": {
+            "page_label": "12",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30",
+          "text": "each resource thread\nSynthetic passage body.",
+          "distance": 0.6579731702804565,
+          "metadata": {
+            "page_label": "31",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-18-chunk-17",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.6843096017837524,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "18",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-45-chunk-44",
+          "text": "thread\nSynthetic passage body.",
+          "distance": 0.6869150996208191,
+          "metadata": {
+            "page_label": "45",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-44-chunk-43",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.6934002041816711,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "44",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1",
+          "text": "waiting\nSynthetic passage body.",
+          "distance": 0.6989582180976868,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "2"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-41-chunk-40",
+          "text": "each resource\nSynthetic passage body.",
+          "distance": 0.6995896100997925,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "41",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32",
+          "text": "each thread\nSynthetic passage body.",
+          "distance": 0.7008451819419861,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "33",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-46-chunk-45",
+          "text": "other resource thread\nSynthetic passage body.",
+          "distance": 0.7116201519966125,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "46"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-23-chunk-22",
+          "text": "each resource thread\nSynthetic passage body.",
+          "distance": 0.7168011665344238,
+          "metadata": {
+            "page_label": "23",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-27-chunk-26",
+          "text": "each resource thread\nSynthetic passage body.",
+          "distance": 0.7239586114883423,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "27"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31",
+          "text": "each resource thread\nSynthetic passage body.",
+          "distance": 0.7297343015670776,
+          "metadata": {
+            "page_label": "32",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-39-chunk-38",
+          "text": "each other resource thread waiting\nSynthetic passage body.",
+          "distance": 0.7310587167739868,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "39",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28",
+          "text": "resource thread\nSynthetic passage body.",
+          "distance": 0.73871248960495,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "29"
+          }
+        }
+      ],
+      "expected_ids": {
+        "current": [
+          "OS lecture 7-Deadlocks_25-1.pdf-page-39-chunk-38",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-4-chunk-3",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-46-chunk-45",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-23-chunk-22"
+        ],
+        "bounded_020": [
+          "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-3-chunk-2",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-4-chunk-3",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30"
+        ]
+      },
+      "required_reference_groups": [
+        [
+          "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9"
+        ]
+      ]
+    },
+    {
+      "id": "calls_three",
+      "question": "Give me 3 different types of system calls",
+      "course": "Operating Systems",
+      "history": [],
+      "resolved_query": "Give me 3 different types of system calls",
+      "candidates": [
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+          "text": "call system type\nSynthetic passage body.",
+          "distance": 0.4823385179042816,
+          "metadata": {
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "11"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11",
+          "text": "call system type\nSynthetic passage body.",
+          "distance": 0.5013175010681152,
+          "metadata": {
+            "page_label": "12",
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+          "text": "call system type\nSynthetic passage body.",
+          "distance": 0.5191192626953125,
+          "metadata": {
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "10"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3",
+          "text": "call system\nSynthetic passage body.",
+          "distance": 0.5431340932846069,
+          "metadata": {
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "4"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-19-chunk-20",
+          "text": "call system\nSynthetic passage body.",
+          "distance": 0.598751425743103,
+          "metadata": {
+            "page_label": "19",
+            "course": "Operating Systems",
+            "file_name": "Introduction to Operating Systems.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-7-chunk-6",
+          "text": "call system\nSynthetic passage body.",
+          "distance": 0.6811542510986328,
+          "metadata": {
+            "page_label": "7",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-11-chunk-11",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7472752332687378,
+          "metadata": {
+            "page_label": "11",
+            "course": "Operating Systems",
+            "file_name": "Introduction to Operating Systems.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-9-chunk-8",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7483027577400208,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "9",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7",
+          "text": "call system\nSynthetic passage body.",
+          "distance": 0.7491370439529419,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "8",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4",
+          "text": "call system\nSynthetic passage body.",
+          "distance": 0.7736713886260986,
+          "metadata": {
+            "page_label": "5",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-6-chunk-5",
+          "text": "call system\nSynthetic passage body.",
+          "distance": 0.7821415066719055,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "6",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-11-chunk-10",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7872669696807861,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "11",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7895798683166504,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "page_label": "17"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-17-chunk-18",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.8075988292694092,
+          "metadata": {
+            "page_label": "17",
+            "file_name": "Introduction to Operating Systems.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-3-chunk-2",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.8195599317550659,
+          "metadata": {
+            "page_label": "3",
+            "course": "Operating Systems",
+            "file_name": "Introduction to Operating Systems.pdf"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-6-chunk-5",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.8259644508361816,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "6",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-3-chunk-2",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.8262114524841309,
+          "metadata": {
+            "page_label": "3",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-18-chunk-19",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.831671416759491,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "course": "Operating Systems",
+            "page_label": "18"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-15-chunk-14",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.8326804637908936,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "15",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-27-chunk-28",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.8391685485839844,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "27",
+            "file_name": "Introduction to Operating Systems.pdf"
+          }
+        }
+      ],
+      "expected_ids": {
+        "current": [
+          "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+          "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11",
+          "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+          "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3",
+          "Introduction to Operating Systems.pdf-page-19-chunk-20"
+        ],
+        "bounded_020": [
+          "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+          "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11",
+          "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+          "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3",
+          "Introduction to Operating Systems.pdf-page-19-chunk-20"
+        ]
+      },
+      "required_reference_groups": [
+        [
+          "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+          "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+          "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11"
+        ]
+      ]
+    },
+    {
+      "id": "calls_list",
+      "question": "Mention the types of system calls",
+      "course": "Operating Systems",
+      "history": [],
+      "resolved_query": "Mention the types of system calls",
+      "candidates": [
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3",
+          "text": "call system\nSynthetic passage body.",
+          "distance": 0.4184677302837372,
+          "metadata": {
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "page_label": "4",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+          "text": "call system type\nSynthetic passage body.",
+          "distance": 0.4280110001564026,
+          "metadata": {
+            "page_label": "11",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11",
+          "text": "call system type\nSynthetic passage body.",
+          "distance": 0.4327583312988281,
+          "metadata": {
+            "page_label": "12",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+          "text": "call system type\nSynthetic passage body.",
+          "distance": 0.48447006940841675,
+          "metadata": {
+            "page_label": "10",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-19-chunk-20",
+          "text": "call system\nSynthetic passage body.",
+          "distance": 0.5011515617370605,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "19"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-7-chunk-6",
+          "text": "call system\nSynthetic passage body.",
+          "distance": 0.5582430958747864,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "7",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7",
+          "text": "call system\nSynthetic passage body.",
+          "distance": 0.673891544342041,
+          "metadata": {
+            "page_label": "8",
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-9-chunk-8",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7092852592468262,
+          "metadata": {
+            "page_label": "9",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4",
+          "text": "call system\nSynthetic passage body.",
+          "distance": 0.7139393091201782,
+          "metadata": {
+            "page_label": "5",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-6-chunk-5",
+          "text": "call system\nSynthetic passage body.",
+          "distance": 0.7217246294021606,
+          "metadata": {
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "6"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-11-chunk-11",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7282388210296631,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "course": "Operating Systems",
+            "page_label": "11"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7689158916473389,
+          "metadata": {
+            "page_label": "17",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 2 - System Services25-1.pdf"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-6-chunk-5",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7698715329170227,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "6",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-3-chunk-2",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7752020955085754,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "course": "Operating Systems",
+            "page_label": "3"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-2-chunk-1",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7794952988624573,
+          "metadata": {
+            "page_label": "2",
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-11-chunk-10",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7818830013275146,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "11",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-27-chunk-28",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7823833227157593,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "27",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-8-chunk-7",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.786011278629303,
+          "metadata": {
+            "file_name": "Introduction to Operating Systems.pdf",
+            "course": "Operating Systems",
+            "page_label": "8"
+          }
+        },
+        {
+          "id": "OS lecture 2 - System Services25-1.pdf-page-15-chunk-14",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7889306545257568,
+          "metadata": {
+            "page_label": "15",
+            "file_name": "OS lecture 2 - System Services25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-17-chunk-18",
+          "text": "system\nSynthetic passage body.",
+          "distance": 0.7905950546264648,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "Introduction to Operating Systems.pdf",
+            "page_label": "17"
+          }
+        }
+      ],
+      "expected_ids": {
+        "current": [
+          "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+          "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11",
+          "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+          "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3",
+          "Introduction to Operating Systems.pdf-page-19-chunk-20"
+        ],
+        "bounded_020": [
+          "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+          "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11",
+          "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3",
+          "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+          "Introduction to Operating Systems.pdf-page-19-chunk-20"
+        ]
+      },
+      "required_reference_groups": [
+        [
+          "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+          "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+          "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11"
+        ]
+      ]
+    },
+    {
+      "id": "deadlock_natural",
+      "question": "what are the conditions for deadlocks to happen",
+      "course": "Operating Systems",
+      "history": [],
+      "resolved_query": "what are the conditions for deadlocks to happen",
+      "candidates": [
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.36302706599235535,
+          "metadata": {
+            "page_label": "2",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-18-chunk-17",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.4080408215522766,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "18",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-17-chunk-16",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.4137302041053772,
+          "metadata": {
+            "page_label": "17",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.4320583939552307,
+          "metadata": {
+            "page_label": "36",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20",
+          "text": "condition deadlock\nSynthetic passage body.",
+          "distance": 0.437796413898468,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "21"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19",
+          "text": "condition deadlock\nSynthetic passage body.",
+          "distance": 0.443683385848999,
+          "metadata": {
+            "page_label": "20",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-34-chunk-33",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.44383054971694946,
+          "metadata": {
+            "page_label": "34",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-19-chunk-18",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.4452202618122101,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "19",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9",
+          "text": "condition deadlock\nSynthetic passage body.",
+          "distance": 0.4520973563194275,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "10"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21",
+          "text": "condition deadlock\nSynthetic passage body.",
+          "distance": 0.45315995812416077,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "22"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-7-chunk-6",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.4598674476146698,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "7",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.4666626751422882,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "35"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-27-chunk-26",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.46738308668136597,
+          "metadata": {
+            "page_label": "27",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-45-chunk-44",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.47934579849243164,
+          "metadata": {
+            "page_label": "45",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.481951504945755,
+          "metadata": {
+            "page_label": "33",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.49048951268196106,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "31"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-44-chunk-43",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.49915650486946106,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "44",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-9-chunk-8",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.501122236251831,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "9",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-38-chunk-37",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5088545083999634,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "38"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-41-chunk-40",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5119984149932861,
+          "metadata": {
+            "page_label": "41",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        }
+      ],
+      "expected_ids": {
+        "current": [
+          "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1"
+        ],
+        "bounded_020": [
+          "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21"
+        ]
+      },
+      "required_reference_groups": [
+        [
+          "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9"
+        ]
+      ]
+    },
+    {
+      "id": "deadlock_four",
+      "question": "what four conditions are necessary for deadlock to happen",
+      "course": "Operating Systems",
+      "history": [],
+      "resolved_query": "what four conditions are necessary for deadlock to happen",
+      "candidates": [
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.45925334095954895,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "2"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19",
+          "text": "condition deadlock necessary\nSynthetic passage body.",
+          "distance": 0.5030801892280579,
+          "metadata": {
+            "page_label": "20",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-18-chunk-17",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5033450722694397,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "18",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21",
+          "text": "condition deadlock necessary\nSynthetic passage body.",
+          "distance": 0.5155514478683472,
+          "metadata": {
+            "page_label": "22",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-17-chunk-16",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5169674754142761,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "17",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20",
+          "text": "condition deadlock necessary\nSynthetic passage body.",
+          "distance": 0.5176169872283936,
+          "metadata": {
+            "page_label": "21",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9",
+          "text": "condition deadlock necessary\nSynthetic passage body.",
+          "distance": 0.5222617387771606,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "10"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5292630791664124,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "36"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-34-chunk-33",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5353380441665649,
+          "metadata": {
+            "page_label": "34",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-7-chunk-6",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5457677841186523,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "7"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5602823495864868,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "33",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5649746656417847,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "35"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-45-chunk-44",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5667073726654053,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "45"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5733733773231506,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "31"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-27-chunk-26",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5744444131851196,
+          "metadata": {
+            "page_label": "27",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5788588523864746,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "30"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-19-chunk-18",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5816295146942139,
+          "metadata": {
+            "page_label": "19",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-38-chunk-37",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5831148028373718,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "38",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-44-chunk-43",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5854611992835999,
+          "metadata": {
+            "page_label": "44",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-28-chunk-27",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.588699221611023,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "28",
+            "course": "Operating Systems"
+          }
+        }
+      ],
+      "expected_ids": {
+        "current": [
+          "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1"
+        ],
+        "bounded_020": [
+          "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1"
+        ]
+      },
+      "required_reference_groups": [
+        [
+          "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9"
+        ]
+      ]
+    },
+    {
+      "id": "deadlock_keywords",
+      "question": "deadlock necessary conditions?",
+      "course": "Operating Systems",
+      "history": [],
+      "resolved_query": "deadlock necessary conditions?",
+      "candidates": [
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19",
+          "text": "condition deadlock necessary\nSynthetic passage body.",
+          "distance": 0.449302613735199,
+          "metadata": {
+            "page_label": "20",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.4513120949268341,
+          "metadata": {
+            "page_label": "2",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-18-chunk-17",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.45207908749580383,
+          "metadata": {
+            "page_label": "18",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20",
+          "text": "condition deadlock necessary\nSynthetic passage body.",
+          "distance": 0.4528506398200989,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "21",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9",
+          "text": "condition deadlock necessary\nSynthetic passage body.",
+          "distance": 0.45501744747161865,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "10"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21",
+          "text": "condition deadlock necessary\nSynthetic passage body.",
+          "distance": 0.4610229730606079,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "22"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-17-chunk-16",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.47838106751441956,
+          "metadata": {
+            "page_label": "17",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.4841572046279907,
+          "metadata": {
+            "page_label": "36",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-34-chunk-33",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.49254897236824036,
+          "metadata": {
+            "page_label": "34",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5092028975486755,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "33",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-28-chunk-27",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5157911777496338,
+          "metadata": {
+            "page_label": "28",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5173750519752502,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "35",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-7-chunk-6",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.519720733165741,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "7",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-19-chunk-18",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5197847485542297,
+          "metadata": {
+            "page_label": "19",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-27-chunk-26",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.53496253490448,
+          "metadata": {
+            "page_label": "27",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5354993939399719,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "31"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-45-chunk-44",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5364442467689514,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "45",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5424817204475403,
+          "metadata": {
+            "page_label": "30",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-38-chunk-37",
+          "text": "deadlock\nSynthetic passage body.",
+          "distance": 0.5578730702400208,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "38"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-9-chunk-8",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.5625631809234619,
+          "metadata": {
+            "page_label": "9",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        }
+      ],
+      "expected_ids": {
+        "current": [
+          "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1"
+        ],
+        "bounded_020": [
+          "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1"
+        ]
+      },
+      "required_reference_groups": [
+        [
+          "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9"
+        ]
+      ]
+    },
+    {
+      "id": "p_rr_followup",
+      "question": "What happens if its time quantum is too large?",
+      "course": "Operating Systems",
+      "history": [
+        {
+          "role": "user",
+          "content": "Explain Round Robin scheduling."
+        },
+        {
+          "role": "assistant",
+          "content": "Round Robin gives each process a fixed time quantum."
+        }
+      ],
+      "resolved_query": "Explain Round Robin scheduling.\nFollow-up: What happens if its time quantum is too large?",
+      "candidates": [
+        {
+          "id": "os_sample.txt-page-unknown-chunk-2",
+          "text": "quantum robin round scheduling time\nSynthetic passage body.",
+          "distance": 0.43363845348358154,
+          "metadata": {
+            "file_name": "os_sample.txt",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "os_sample.txt-page-unknown-chunk-4",
+          "text": "scheduling time\nSynthetic passage body.",
+          "distance": 0.8169699311256409,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "os_sample.txt"
+          }
+        },
+        {
+          "id": "os_sample.txt-page-unknown-chunk-1",
+          "text": "scheduling time\nSynthetic passage body.",
+          "distance": 0.821175217628479,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "os_sample.txt"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-16-chunk-15",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8219775557518005,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "16"
+          }
+        },
+        {
+          "id": "os_sample.txt-page-unknown-chunk-3",
+          "text": "scheduling\nSynthetic passage body.",
+          "distance": 0.8479857444763184,
+          "metadata": {
+            "file_name": "os_sample.txt",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-23-chunk-22",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8480828404426575,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "23"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.860811173915863,
+          "metadata": {
+            "page_label": "31",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8648501038551331,
+          "metadata": {
+            "page_label": "36",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8729391098022461,
+          "metadata": {
+            "page_label": "2",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28",
+          "text": "time\nSynthetic passage body.",
+          "distance": 0.8776000142097473,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "29",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8824641704559326,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "32"
+          }
+        },
+        {
+          "id": "Introduction to Operating Systems.pdf-page-14-chunk-14",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8824801445007324,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "14",
+            "file_name": "Introduction to Operating Systems.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8840388059616089,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "30",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-38-chunk-37",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8856629133224487,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems",
+            "page_label": "38"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-13-chunk-12",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8862271904945374,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "13"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-11-chunk-10",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8877793550491333,
+          "metadata": {
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "11",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-15-chunk-14",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8949983716011047,
+          "metadata": {
+            "course": "Operating Systems",
+            "page_label": "15",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-37-chunk-36",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.895106315612793,
+          "metadata": {
+            "page_label": "37",
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.9018241763114929,
+          "metadata": {
+            "page_label": "33",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "course": "Operating Systems"
+          }
+        },
+        {
+          "id": "OS lecture 7-Deadlocks_25-1.pdf-page-14-chunk-13",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.9029497504234314,
+          "metadata": {
+            "course": "Operating Systems",
+            "file_name": "OS lecture 7-Deadlocks_25-1.pdf",
+            "page_label": "14"
+          }
+        }
+      ],
+      "expected_ids": {
+        "current": [
+          "os_sample.txt-page-unknown-chunk-2",
+          "os_sample.txt-page-unknown-chunk-4",
+          "os_sample.txt-page-unknown-chunk-1",
+          "os_sample.txt-page-unknown-chunk-3",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28"
+        ],
+        "bounded_020": [
+          "os_sample.txt-page-unknown-chunk-2",
+          "os_sample.txt-page-unknown-chunk-4",
+          "os_sample.txt-page-unknown-chunk-1",
+          "OS lecture 7-Deadlocks_25-1.pdf-page-16-chunk-15",
+          "os_sample.txt-page-unknown-chunk-3"
+        ]
+      },
+      "required_reference_groups": [
+        [
+          "os_sample.txt-page-unknown-chunk-2"
+        ]
+      ]
+    },
+    {
+      "id": "p_star_followup",
+      "question": "What happens if that central device fails?",
+      "course": "Networking",
+      "history": [
+        {
+          "role": "user",
+          "content": "Explain star topology."
+        },
+        {
+          "role": "assistant",
+          "content": "Devices connect to a central hub or switch."
+        }
+      ],
+      "resolved_query": "Explain star topology.\nFollow-up: What happens if that central device fails?",
+      "candidates": [
+        {
+          "id": "networking summary.pdf-page-7-chunk-9",
+          "text": "central device star topology\nSynthetic passage body.",
+          "distance": 0.36324742436408997,
+          "metadata": {
+            "page_label": "7",
+            "file_name": "networking summary.pdf",
+            "course": "Networking"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-7-chunk-11",
+          "text": "star topology\nSynthetic passage body.",
+          "distance": 0.6446390151977539,
+          "metadata": {
+            "course": "Networking",
+            "file_name": "networking summary.pdf",
+            "page_label": "7"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-7-chunk-10",
+          "text": "device topology\nSynthetic passage body.",
+          "distance": 0.7202069759368896,
+          "metadata": {
+            "course": "Networking",
+            "page_label": "7",
+            "file_name": "networking summary.pdf"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-6-chunk-8",
+          "text": "central device fail\nSynthetic passage body.",
+          "distance": 0.770034670829773,
+          "metadata": {
+            "course": "Networking",
+            "page_label": "6",
+            "file_name": "networking summary.pdf"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-8-chunk-12",
+          "text": "star topology\nSynthetic passage body.",
+          "distance": 0.7916035056114197,
+          "metadata": {
+            "course": "Networking",
+            "page_label": "8",
+            "file_name": "networking summary.pdf"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-5-chunk-7",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8666062951087952,
+          "metadata": {
+            "file_name": "networking summary.pdf",
+            "page_label": "5",
+            "course": "Networking"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-4-chunk-5",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.9517601132392883,
+          "metadata": {
+            "file_name": "networking summary.pdf",
+            "course": "Networking",
+            "page_label": "4"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-5-chunk-6",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.9838546514511108,
+          "metadata": {
+            "course": "Networking",
+            "file_name": "networking summary.pdf",
+            "page_label": "5"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-2-chunk-3",
+          "text": "device\nSynthetic passage body.",
+          "distance": 1.0203330516815186,
+          "metadata": {
+            "file_name": "networking summary.pdf",
+            "course": "Networking",
+            "page_label": "2"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-10-chunk-15",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 1.0207104682922363,
+          "metadata": {
+            "page_label": "10",
+            "course": "Networking",
+            "file_name": "networking summary.pdf"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-1-chunk-0",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 1.031803846359253,
+          "metadata": {
+            "course": "Networking",
+            "file_name": "networking summary.pdf",
+            "page_label": "1"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-9-chunk-13",
+          "text": "device\nSynthetic passage body.",
+          "distance": 1.033639907836914,
+          "metadata": {
+            "page_label": "9",
+            "course": "Networking",
+            "file_name": "networking summary.pdf"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-10-chunk-14",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 1.057952642440796,
+          "metadata": {
+            "page_label": "10",
+            "file_name": "networking summary.pdf",
+            "course": "Networking"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-2-chunk-2",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 1.064317226409912,
+          "metadata": {
+            "file_name": "networking summary.pdf",
+            "course": "Networking",
+            "page_label": "2"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-3-chunk-4",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 1.0769052505493164,
+          "metadata": {
+            "file_name": "networking summary.pdf",
+            "page_label": "3",
+            "course": "Networking"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-1-chunk-1",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 1.0965746641159058,
+          "metadata": {
+            "page_label": "1",
+            "file_name": "networking summary.pdf",
+            "course": "Networking"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-12-chunk-17",
+          "text": "up\nSynthetic passage body.",
+          "distance": 1.1051207780838013,
+          "metadata": {
+            "course": "Networking",
+            "file_name": "networking summary.pdf",
+            "page_label": "12"
+          }
+        },
+        {
+          "id": "networking summary.pdf-page-11-chunk-16",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 1.1125385761260986,
+          "metadata": {
+            "file_name": "networking summary.pdf",
+            "course": "Networking",
+            "page_label": "11"
+          }
+        }
+      ],
+      "expected_ids": {
+        "current": [
+          "networking summary.pdf-page-7-chunk-9",
+          "networking summary.pdf-page-6-chunk-8",
+          "networking summary.pdf-page-7-chunk-11",
+          "networking summary.pdf-page-7-chunk-10",
+          "networking summary.pdf-page-8-chunk-12"
+        ],
+        "bounded_020": [
+          "networking summary.pdf-page-7-chunk-9",
+          "networking summary.pdf-page-7-chunk-11",
+          "networking summary.pdf-page-7-chunk-10",
+          "networking summary.pdf-page-6-chunk-8",
+          "networking summary.pdf-page-8-chunk-12"
+        ]
+      },
+      "required_reference_groups": [
+        [
+          "networking summary.pdf-page-7-chunk-9"
+        ]
+      ]
+    },
+    {
+      "id": "p_wagner_followup",
+      "question": "What did he believe his operas would do?",
+      "course": "Music",
+      "history": [
+        {
+          "role": "user",
+          "content": "Who is Wagner?"
+        },
+        {
+          "role": "assistant",
+          "content": "Richard Wagner was a composer."
+        }
+      ],
+      "resolved_query": "Who is Wagner?\nFollow-up: What did he believe his operas would do?",
+      "candidates": [
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3",
+          "text": "wagner\nSynthetic passage body.",
+          "distance": 0.5169471502304077,
+          "metadata": {
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+            "page_label": "4",
+            "course": "Music"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-14-chunk-13",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.5622263550758362,
+          "metadata": {
+            "course": "Music",
+            "page_label": "14",
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-8-chunk-7",
+          "text": "wagner\nSynthetic passage body.",
+          "distance": 0.5623820424079895,
+          "metadata": {
+            "page_label": "8",
+            "course": "Music",
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-2-chunk-1",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.5869314670562744,
+          "metadata": {
+            "course": "Music",
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+            "page_label": "2"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-6-chunk-5",
+          "text": "opera wagner\nSynthetic passage body.",
+          "distance": 0.6283464431762695,
+          "metadata": {
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+            "course": "Music",
+            "page_label": "6"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-7-chunk-6",
+          "text": "wagner\nSynthetic passage body.",
+          "distance": 0.63238924741745,
+          "metadata": {
+            "page_label": "7",
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+            "course": "Music"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-5-chunk-4",
+          "text": "wagner\nSynthetic passage body.",
+          "distance": 0.6416726112365723,
+          "metadata": {
+            "page_label": "5",
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+            "course": "Music"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-6-chunk-5",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.7005974054336548,
+          "metadata": {
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf",
+            "course": "Music",
+            "page_label": "6"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-5-chunk-4",
+          "text": "opera\nSynthetic passage body.",
+          "distance": 0.7348764538764954,
+          "metadata": {
+            "page_label": "5",
+            "course": "Music",
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-11-chunk-10",
+          "text": "wagner\nSynthetic passage body.",
+          "distance": 0.7348818182945251,
+          "metadata": {
+            "page_label": "11",
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+            "course": "Music"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-5-chunk-4",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.746414303779602,
+          "metadata": {
+            "page_label": "5",
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf",
+            "course": "Music"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-15-chunk-14",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.7499730587005615,
+          "metadata": {
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf",
+            "page_label": "15",
+            "course": "Music"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-12-chunk-11",
+          "text": "wagner\nSynthetic passage body.",
+          "distance": 0.7633242607116699,
+          "metadata": {
+            "page_label": "12",
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+            "course": "Music"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3",
+          "text": "opera\nSynthetic passage body.",
+          "distance": 0.7667115330696106,
+          "metadata": {
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf",
+            "course": "Music",
+            "page_label": "4"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-13-chunk-12",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.7766940593719482,
+          "metadata": {
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+            "course": "Music",
+            "page_label": "13"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-9-chunk-8",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.7854773998260498,
+          "metadata": {
+            "page_label": "9",
+            "course": "Music",
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-9-chunk-8",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.786069393157959,
+          "metadata": {
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf",
+            "course": "Music",
+            "page_label": "9"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-6-chunk-5",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.7980009317398071,
+          "metadata": {
+            "course": "Music",
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf",
+            "page_label": "6"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-10-chunk-9",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8127484321594238,
+          "metadata": {
+            "page_label": "10",
+            "course": "Music",
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf"
+          }
+        },
+        {
+          "id": "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-3-chunk-2",
+          "text": "Unmatched heading\nSynthetic passage body.",
+          "distance": 0.8172292709350586,
+          "metadata": {
+            "file_name": "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf",
+            "page_label": "3",
+            "course": "Music"
+          }
+        }
+      ],
+      "expected_ids": {
+        "current": [
+          "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-6-chunk-5",
+          "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3",
+          "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-8-chunk-7",
+          "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-7-chunk-6",
+          "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-5-chunk-4"
+        ],
+        "bounded_020": [
+          "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3",
+          "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-8-chunk-7",
+          "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-6-chunk-5",
+          "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-14-chunk-13",
+          "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-2-chunk-1"
+        ]
+      },
+      "required_reference_groups": [
+        [
+          "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3"
+        ]
+      ]
+    }
+  ]
+}

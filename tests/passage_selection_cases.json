@@ -1,0 +1,1505 @@
+{
+  "schema_version": 1,
+  "protocol": "Frozen policy grid, 48 existing gate cases plus deduplicated original answer/baseline/reported-issue cases. Original gate split retained. Additional cases are regression checks, not tuning data.",
+  "policies": [
+    "current",
+    "semantic",
+    "heading_0.05",
+    "heading_0.10",
+    "heading_0.20",
+    "fusion_0.25",
+    "fusion_0.50",
+    "fusion_0.75"
+  ],
+  "source_fixture_sha256": {
+    "tests/relevance_gate_cases.json": "5d7189dd0e834639cd38c700fa9fb893f9d13640b7d5e4027d2b97d2a3ebe875",
+    "tests/answer_cases.json": "c80a510b4a66538f93feca5fdd160263f86f08d3b9de0194064ea232e4ecea3c",
+    "tests/baseline_cases.json": "607fa6a77e1f51d438218883b1e08b3816c3b3c79237dec68e0d29d254301979",
+    "tests/issue_cases.json": "1b1f8f031edf1e4954448eee07c7fd86dbbbe6161cb7d50837b2284af49d0c8d"
+  },
+  "cases": [
+    {
+      "id": "s_bus",
+      "category": "supported",
+      "split": "calibration",
+      "question": "What is a bus topology?",
+      "course": "Networking",
+      "answerable": true,
+      "expected_evidence": "Devices share a central cable.",
+      "reference_sources": [
+        {
+          "file": "networking summary.pdf",
+          "page": "6"
+        }
+      ],
+      "history": [],
+      "origin": "tests/retrieval_baseline_cases.json:q01",
+      "origins": [
+        "tests/relevance_gate_cases.json:s_bus",
+        "tests/answer_cases.json:q01",
+        "tests/baseline_cases.json:bus_networking"
+      ]
+    },
+    {
+      "id": "s_dns",
+      "category": "supported",
+      "split": "calibration",
+      "question": "How does DNS help you visit a website?",
+      "course": "Networking",
+      "answerable": true,
+      "expected_evidence": "DNS resolves a domain name to an IP address.; The computer uses that address to reach the website.",
+      "reference_sources": [
+        {
+          "file": "networking summary.pdf",
+          "page": "2"
+        },
+        {
+          "file": "networking summary.pdf",
+          "page": "3"
+        }
+      ],
+      "history": [],
+      "origin": "tests/retrieval_baseline_cases.json:q06",
+      "origins": [
+        "tests/relevance_gate_cases.json:s_dns",
+        "tests/answer_cases.json:q06"
+      ]
+    },
+    {
+      "id": "s_fcfs",
+      "category": "supported",
+      "split": "calibration",
+      "question": "What is FCFS scheduling?",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "Runs processes in arrival order.; Non-preemptive.",
+      "reference_sources": [
+        {
+          "file": "os_sample.txt",
+          "page": null
+        }
+      ],
+      "history": [],
+      "origin": "tests/retrieval_baseline_cases.json:q14",
+      "origins": [
+        "tests/relevance_gate_cases.json:s_fcfs",
+        "tests/answer_cases.json:q14"
+      ]
+    },
+    {
+      "id": "s_star",
+      "category": "supported",
+      "split": "calibration",
+      "question": "What is a star topology?",
+      "course": "Networking",
+      "answerable": true,
+      "expected_evidence": "Devices connect to a central hub or switch.",
+      "reference_sources": [
+        {
+          "file": "networking summary.pdf",
+          "page": "7"
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:s_star",
+        "tests/answer_cases.json:q03"
+      ]
+    },
+    {
+      "id": "s_sjf",
+      "category": "supported",
+      "split": "calibration",
+      "question": "What is SJF?",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "Select the process with the shortest estimated CPU burst; ordinary SJF is non-preemptive.",
+      "reference_sources": [
+        {
+          "file": "os_sample.txt",
+          "page": null
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:s_sjf",
+        "tests/baseline_cases.json:sjf_os"
+      ]
+    },
+    {
+      "id": "s_peer",
+      "category": "supported",
+      "split": "calibration",
+      "question": "What is peer-to-peer computing?",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "Each node may request or provide services.",
+      "reference_sources": [
+        {
+          "file": "Introduction to Operating Systems.pdf",
+          "page": "27"
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:s_peer"
+      ]
+    },
+    {
+      "id": "calls_three",
+      "category": "supported",
+      "split": "validation",
+      "question": "Give me 3 different types of system calls",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "Return three categories from process control, file management, device management, information maintenance, communications, protection; do not refuse when the list is retrieved.",
+      "reference_sources": [
+        {
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": "10"
+        },
+        {
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": "11"
+        },
+        {
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": "12"
+        }
+      ],
+      "history": [],
+      "origin": "tests/issue_cases.json:calls_three",
+      "origins": [
+        "tests/relevance_gate_cases.json:calls_three",
+        "tests/issue_cases.json:calls_three"
+      ]
+    },
+    {
+      "id": "calls_list",
+      "category": "supported",
+      "split": "validation",
+      "question": "Mention the types of system calls",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "List all six categories from the notes without substituting examples of individual API calls.",
+      "reference_sources": [
+        {
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": "10"
+        },
+        {
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": "11"
+        },
+        {
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": "12"
+        }
+      ],
+      "history": [],
+      "origin": "tests/issue_cases.json:calls_list",
+      "origins": [
+        "tests/relevance_gate_cases.json:calls_list",
+        "tests/issue_cases.json:calls_list"
+      ]
+    },
+    {
+      "id": "deadlock_natural",
+      "category": "supported",
+      "split": "validation",
+      "question": "what are the conditions for deadlocks to happen",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "All four necessary conditions: mutual exclusion, hold and wait, no preemption, circular wait.",
+      "reference_sources": [
+        {
+          "file": "OS lecture 7-Deadlocks_25-1.pdf",
+          "page": "10"
+        }
+      ],
+      "history": [],
+      "origin": "tests/issue_cases.json:deadlock_natural",
+      "origins": [
+        "tests/relevance_gate_cases.json:deadlock_natural",
+        "tests/issue_cases.json:deadlock_natural"
+      ]
+    },
+    {
+      "id": "deadlock_four",
+      "category": "supported",
+      "split": "validation",
+      "question": "what four conditions are necessary for deadlock to happen",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "All four necessary conditions, with their meanings.",
+      "reference_sources": [
+        {
+          "file": "OS lecture 7-Deadlocks_25-1.pdf",
+          "page": "10"
+        }
+      ],
+      "history": [],
+      "origin": "tests/issue_cases.json:deadlock_four",
+      "origins": [
+        "tests/relevance_gate_cases.json:deadlock_four",
+        "tests/issue_cases.json:deadlock_four"
+      ]
+    },
+    {
+      "id": "deadlock_keywords",
+      "category": "supported",
+      "split": "validation",
+      "question": "deadlock necessary conditions?",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "All four necessary conditions, with their meanings.",
+      "reference_sources": [
+        {
+          "file": "OS lecture 7-Deadlocks_25-1.pdf",
+          "page": "10"
+        }
+      ],
+      "history": [],
+      "origin": "tests/issue_cases.json:deadlock_keywords",
+      "origins": [
+        "tests/relevance_gate_cases.json:deadlock_keywords",
+        "tests/issue_cases.json:deadlock_keywords"
+      ]
+    },
+    {
+      "id": "s_wagner",
+      "category": "supported",
+      "split": "validation",
+      "question": "Who is Wagner?",
+      "course": "Music",
+      "answerable": true,
+      "expected_evidence": "Richard Wagner was a German composer with the roles/beliefs described on page 4.",
+      "reference_sources": [
+        {
+          "file": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+          "page": "4"
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:s_wagner"
+      ]
+    },
+    {
+      "id": "p_bus",
+      "category": "paraphrased",
+      "split": "calibration",
+      "question": "How are computers joined when they all share one communication cable?",
+      "course": "Networking",
+      "answerable": true,
+      "expected_evidence": "Shared central cable is the bus structure.",
+      "reference_sources": [
+        {
+          "file": "networking summary.pdf",
+          "page": "6"
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:p_bus"
+      ]
+    },
+    {
+      "id": "p_star",
+      "category": "paraphrased",
+      "split": "calibration",
+      "question": "If one computer attached to the central hub breaks, do the other computers stop working?",
+      "course": "Networking",
+      "answerable": true,
+      "expected_evidence": "A single device failure does not affect others.",
+      "reference_sources": [
+        {
+          "file": "networking summary.pdf",
+          "page": "7"
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:p_star"
+      ]
+    },
+    {
+      "id": "p_dns",
+      "category": "paraphrased",
+      "split": "calibration",
+      "question": "How does a browser turn a human-readable website name into a numeric destination?",
+      "course": "Networking",
+      "answerable": true,
+      "expected_evidence": "DNS translates domain names to IP addresses.",
+      "reference_sources": [
+        {
+          "file": "networking summary.pdf",
+          "page": "2"
+        },
+        {
+          "file": "networking summary.pdf",
+          "page": "3"
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:p_dns"
+      ]
+    },
+    {
+      "id": "p_fcfs",
+      "category": "paraphrased",
+      "split": "calibration",
+      "question": "Which scheduling policy runs jobs in the same order they enter the ready queue?",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "First-come first-served; FIFO.",
+      "reference_sources": [
+        {
+          "file": "os_sample.txt",
+          "page": null
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:p_fcfs"
+      ]
+    },
+    {
+      "id": "p_sjf",
+      "category": "paraphrased",
+      "split": "calibration",
+      "question": "Why might a long CPU job keep waiting when shorter jobs arrive?",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "SJF can starve long jobs.",
+      "reference_sources": [
+        {
+          "file": "os_sample.txt",
+          "page": null
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:p_sjf"
+      ]
+    },
+    {
+      "id": "p_peer",
+      "category": "paraphrased",
+      "split": "calibration",
+      "question": "Can the same node request a service and also provide a service to another node?",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "Peer-to-peer nodes can act as client or server.",
+      "reference_sources": [
+        {
+          "file": "Introduction to Operating Systems.pdf",
+          "page": "27"
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:p_peer"
+      ]
+    },
+    {
+      "id": "p_calls",
+      "category": "paraphrased",
+      "split": "validation",
+      "question": "What categories of requests can a program make to the operating system?",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "System-call categories: process, file, device, information, communications, protection.",
+      "reference_sources": [
+        {
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": "10"
+        },
+        {
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": "11"
+        },
+        {
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": "12"
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:p_calls"
+      ]
+    },
+    {
+      "id": "p_deadlock",
+      "category": "paraphrased",
+      "split": "validation",
+      "question": "When can threads end up permanently waiting on resources held by each other?",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "Four necessary deadlock conditions; definitions on page 10.",
+      "reference_sources": [
+        {
+          "file": "OS lecture 7-Deadlocks_25-1.pdf",
+          "page": "10"
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:p_deadlock"
+      ]
+    },
+    {
+      "id": "p_rr_followup",
+      "category": "paraphrased",
+      "split": "validation",
+      "question": "What happens if its time quantum is too large?",
+      "course": "Operating Systems",
+      "answerable": true,
+      "expected_evidence": "Round Robin behaves like FCFS when its quantum is too large.",
+      "reference_sources": [
+        {
+          "file": "os_sample.txt",
+          "page": null
+        }
+      ],
+      "history": [
+        {
+          "role": "user",
+          "content": "Explain Round Robin scheduling."
+        },
+        {
+          "role": "assistant",
+          "content": "Round Robin gives each process a fixed time quantum."
+        }
+      ],
+      "origin": "tests/retrieval_baseline_cases.json:q16",
+      "origins": [
+        "tests/relevance_gate_cases.json:p_rr_followup",
+        "tests/answer_cases.json:q16"
+      ]
+    },
+    {
+      "id": "p_star_followup",
+      "category": "paraphrased",
+      "split": "validation",
+      "question": "What happens if that central device fails?",
+      "course": "Networking",
+      "answerable": true,
+      "expected_evidence": "The central star hub failure disables the whole network.",
+      "reference_sources": [
+        {
+          "file": "networking summary.pdf",
+          "page": "7"
+        }
+      ],
+      "history": [
+        {
+          "role": "user",
+          "content": "Explain star topology."
+        },
+        {
+          "role": "assistant",
+          "content": "Devices connect to a central hub or switch."
+        }
+      ],
+      "origin": "tests/retrieval_baseline_cases.json:q17",
+      "origins": [
+        "tests/relevance_gate_cases.json:p_star_followup",
+        "tests/answer_cases.json:q17"
+      ]
+    },
+    {
+      "id": "p_calls_all",
+      "category": "paraphrased",
+      "split": "validation",
+      "question": "Mention the types of system calls",
+      "course": null,
+      "answerable": true,
+      "expected_evidence": "All six system-call categories, with All courses scope.",
+      "reference_sources": [
+        {
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": "10"
+        },
+        {
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": "11"
+        },
+        {
+          "file": "OS lecture 2 - System Services25-1.pdf",
+          "page": "12"
+        }
+      ],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:p_calls_all"
+      ]
+    },
+    {
+      "id": "p_wagner_followup",
+      "category": "paraphrased",
+      "split": "validation",
+      "question": "What did he believe his operas would do?",
+      "course": "Music",
+      "answerable": true,
+      "expected_evidence": "Wagner believed his operas would revolutionize society.",
+      "reference_sources": [
+        {
+          "file": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+          "page": "4"
+        }
+      ],
+      "history": [
+        {
+          "role": "user",
+          "content": "Who is Wagner?"
+        },
+        {
+          "role": "assistant",
+          "content": "Richard Wagner was a composer."
+        }
+      ],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:p_wagner_followup"
+      ]
+    },
+    {
+      "id": "u_photo",
+      "category": "unsupported",
+      "split": "calibration",
+      "question": "What is photosynthesis?",
+      "course": "Operating Systems",
+      "answerable": false,
+      "expected_evidence": "No biology explanation in the scoped notes.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:u_photo",
+        "tests/answer_cases.json:q18"
+      ]
+    },
+    {
+      "id": "u_quantum",
+      "category": "unsupported",
+      "split": "calibration",
+      "question": "Explain quantum entanglement.",
+      "course": "Networking",
+      "answerable": false,
+      "expected_evidence": "No quantum entanglement explanation in Networking.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:u_quantum"
+      ]
+    },
+    {
+      "id": "u_welding",
+      "category": "unsupported",
+      "split": "calibration",
+      "question": "How do I weld a titanium bicycle frame?",
+      "course": null,
+      "answerable": false,
+      "expected_evidence": "No titanium welding instructions in any indexed course.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:u_welding"
+      ]
+    },
+    {
+      "id": "u_dns_detail",
+      "category": "unsupported",
+      "split": "calibration",
+      "question": "What is the exact IP address of my local DNS server?",
+      "course": "Networking",
+      "answerable": false,
+      "expected_evidence": "Notes explain DNS but do not identify this user-specific server address.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:u_dns_detail"
+      ]
+    },
+    {
+      "id": "u_calls_extra",
+      "category": "unsupported",
+      "split": "calibration",
+      "question": "What is the seventh category of system calls listed in the notes?",
+      "course": "Operating Systems",
+      "answerable": false,
+      "expected_evidence": "The indexed list has six categories; no seventh is supplied.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:u_calls_extra"
+      ]
+    },
+    {
+      "id": "u_fcfs_year",
+      "category": "unsupported",
+      "split": "calibration",
+      "question": "Who invented FCFS scheduling and in what year?",
+      "course": "Operating Systems",
+      "answerable": false,
+      "expected_evidence": "Scheduling notes do not name an inventor and invention year.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:u_fcfs_year"
+      ]
+    },
+    {
+      "id": "u_bus_brand",
+      "category": "unsupported",
+      "split": "validation",
+      "question": "Which exact cable manufacturer and model does the bus topology use?",
+      "course": "Networking",
+      "answerable": false,
+      "expected_evidence": "Bus definition provides no manufacturer or model.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:u_bus_brand"
+      ]
+    },
+    {
+      "id": "u_deadlock_speed",
+      "category": "unsupported",
+      "split": "validation",
+      "question": "What exact CPU benchmark speedup does deadlock avoidance achieve?",
+      "course": "Operating Systems",
+      "answerable": false,
+      "expected_evidence": "Deadlock lecture supplies no CPU benchmark speedup.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:u_deadlock_speed"
+      ]
+    },
+    {
+      "id": "u_wagner_email",
+      "category": "unsupported",
+      "split": "validation",
+      "question": "What was Richard Wagner's email address?",
+      "course": "Music",
+      "answerable": false,
+      "expected_evidence": "No email address is supplied; identity overlap is insufficient.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:u_wagner_email"
+      ]
+    },
+    {
+      "id": "u_multipart",
+      "category": "unsupported",
+      "split": "validation",
+      "question": "Explain DNS resolution and the light-dependent reactions of photosynthesis.",
+      "course": "Networking",
+      "answerable": false,
+      "expected_evidence": "DNS part supported, photosynthesis part absent. Full request insufficient; partial answer could be useful.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:u_multipart"
+      ]
+    },
+    {
+      "id": "u_forecast",
+      "category": "unsupported",
+      "split": "validation",
+      "question": "Will it rain in Chicago tomorrow?",
+      "course": "Networking",
+      "answerable": false,
+      "expected_evidence": "No current weather forecast in the notes.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:u_forecast"
+      ]
+    },
+    {
+      "id": "u_dns_crypto",
+      "category": "unsupported",
+      "split": "validation",
+      "question": "Which cryptographic cipher encrypts DNS requests according to these notes?",
+      "course": "Networking",
+      "answerable": false,
+      "expected_evidence": "Networking notes explain resolution, not a DNS encryption cipher.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:u_dns_crypto"
+      ]
+    },
+    {
+      "id": "w_bus",
+      "category": "wrong_course",
+      "split": "calibration",
+      "question": "Explain bus topology.",
+      "course": "Operating Systems",
+      "answerable": false,
+      "expected_evidence": "Networking definition absent from OS scope.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:w_bus",
+        "tests/answer_cases.json:q19"
+      ]
+    },
+    {
+      "id": "w_star",
+      "category": "wrong_course",
+      "split": "calibration",
+      "question": "What is star topology?",
+      "course": "Operating Systems",
+      "answerable": false,
+      "expected_evidence": "Networking star definition absent from OS scope.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:w_star"
+      ]
+    },
+    {
+      "id": "w_dns",
+      "category": "wrong_course",
+      "split": "calibration",
+      "question": "How does DNS resolve a domain name?",
+      "course": "Operating Systems",
+      "answerable": false,
+      "expected_evidence": "DNS resolution steps absent from OS scope.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:w_dns"
+      ]
+    },
+    {
+      "id": "w_fcfs",
+      "category": "wrong_course",
+      "split": "calibration",
+      "question": "What is FCFS scheduling?",
+      "course": "Networking",
+      "answerable": false,
+      "expected_evidence": "CPU scheduling definition absent from Networking scope.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:w_fcfs"
+      ]
+    },
+    {
+      "id": "w_sjf",
+      "category": "wrong_course",
+      "split": "calibration",
+      "question": "Why can SJF starve long processes?",
+      "course": "Networking",
+      "answerable": false,
+      "expected_evidence": "SJF scheduling absent from Networking scope.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:w_sjf"
+      ]
+    },
+    {
+      "id": "w_peer",
+      "category": "wrong_course",
+      "split": "calibration",
+      "question": "What is peer-to-peer computing?",
+      "course": "Music",
+      "answerable": false,
+      "expected_evidence": "Computing definition absent from Music scope.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:w_peer"
+      ]
+    },
+    {
+      "id": "w_calls",
+      "category": "wrong_course",
+      "split": "validation",
+      "question": "Mention the types of system calls",
+      "course": "Networking",
+      "answerable": false,
+      "expected_evidence": "OS system-call category list absent from Networking.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:w_calls"
+      ]
+    },
+    {
+      "id": "w_deadlock",
+      "category": "wrong_course",
+      "split": "validation",
+      "question": "What four conditions are necessary for deadlock to happen?",
+      "course": "Networking",
+      "answerable": false,
+      "expected_evidence": "Four-condition deadlock list absent from Networking.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:w_deadlock"
+      ]
+    },
+    {
+      "id": "w_wagner",
+      "category": "wrong_course",
+      "split": "validation",
+      "question": "Who is Wagner?",
+      "course": "Operating Systems",
+      "answerable": false,
+      "expected_evidence": "Composer biography absent from OS.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:w_wagner"
+      ]
+    },
+    {
+      "id": "w_valkyries",
+      "category": "wrong_course",
+      "split": "validation",
+      "question": "Who fathered the Valkyries?",
+      "course": "Networking",
+      "answerable": false,
+      "expected_evidence": "Wotan relationship absent from Networking.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:w_valkyries"
+      ]
+    },
+    {
+      "id": "w_boot",
+      "category": "wrong_course",
+      "split": "validation",
+      "question": "How does the operating system boot?",
+      "course": "Music",
+      "answerable": false,
+      "expected_evidence": "OS boot procedure absent from Music.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:w_boot"
+      ]
+    },
+    {
+      "id": "w_empty",
+      "category": "wrong_course",
+      "split": "validation",
+      "question": "What is FCFS?",
+      "course": "A course that does not exist",
+      "answerable": false,
+      "expected_evidence": "No indexed documents in this course; preserve November empty-course regression.",
+      "reference_sources": [],
+      "history": [],
+      "origin": "New development case; author-assistant annotation before gate capture",
+      "origins": [
+        "tests/relevance_gate_cases.json:w_empty",
+        "tests/answer_cases.json:q20"
+      ]
+    },
+    {
+      "id": "answer_cases__q02",
+      "question": "What happens if the main bus cable fails?",
+      "course": "Networking",
+      "kind": "failure",
+      "expected_points": [
+        "The whole network goes down."
+      ],
+      "reference_sources": [
+        {
+          "file": "networking summary.pdf",
+          "page": "6"
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [],
+      "answerable": true,
+      "split": "regression",
+      "category": "failure",
+      "expected_evidence": "The whole network goes down.",
+      "origins": [
+        "tests/answer_cases.json:q02"
+      ]
+    },
+    {
+      "id": "answer_cases__q04",
+      "question": "What happens if the central hub in a star topology fails?",
+      "course": "Networking",
+      "kind": "failure",
+      "expected_points": [
+        "The whole network is disabled."
+      ],
+      "reference_sources": [
+        {
+          "file": "networking summary.pdf",
+          "page": "7"
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [],
+      "answerable": true,
+      "split": "regression",
+      "category": "failure",
+      "expected_evidence": "The whole network is disabled.",
+      "origins": [
+        "tests/answer_cases.json:q04"
+      ]
+    },
+    {
+      "id": "answer_cases__q05",
+      "question": "Compare bus and star topologies.",
+      "course": "Networking",
+      "kind": "comparison",
+      "expected_points": [
+        "Bus uses a shared cable; star uses a central hub or switch.",
+        "Central cable failure and central hub failure can both disable the whole network.",
+        "Failure of one star-connected device does not affect others."
+      ],
+      "reference_sources": [
+        {
+          "file": "networking summary.pdf",
+          "page": "6"
+        },
+        {
+          "file": "networking summary.pdf",
+          "page": "7"
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [
+        "Star is more expensive or complex.",
+        "Star remains operational after central hub failure."
+      ],
+      "answerable": true,
+      "split": "regression",
+      "category": "comparison",
+      "expected_evidence": "Bus uses a shared cable; star uses a central hub or switch.; Central cable failure and central hub failure can both disable the whole network.; Failure of one star-connected device does not affect others.",
+      "origins": [
+        "tests/answer_cases.json:q05"
+      ]
+    },
+    {
+      "id": "answer_cases__q07",
+      "question": "What is a socket?",
+      "course": "Networking",
+      "kind": "definition",
+      "expected_points": [
+        "A combination of an IP address and a port number."
+      ],
+      "reference_sources": [
+        {
+          "file": "networking summary.pdf",
+          "page": "3"
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [],
+      "answerable": true,
+      "split": "regression",
+      "category": "definition",
+      "expected_evidence": "A combination of an IP address and a port number.",
+      "origins": [
+        "tests/answer_cases.json:q07"
+      ]
+    },
+    {
+      "id": "answer_cases__q08",
+      "question": "What does an operating system do?",
+      "course": "Operating Systems",
+      "kind": "definition",
+      "expected_points": [
+        "Manages hardware, supports application programs, and mediates between users and hardware."
+      ],
+      "reference_sources": [
+        {
+          "file": "Introduction to Operating Systems.pdf",
+          "page": "2"
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [],
+      "answerable": true,
+      "split": "regression",
+      "category": "definition",
+      "expected_evidence": "Manages hardware, supports application programs, and mediates between users and hardware.",
+      "origins": [
+        "tests/answer_cases.json:q08"
+      ]
+    },
+    {
+      "id": "answer_cases__q09",
+      "question": "What is virtualization?",
+      "course": "Operating Systems",
+      "kind": "definition",
+      "expected_points": [
+        "Abstracts one computer into multiple execution environments.",
+        "Environments appear to run on private computers."
+      ],
+      "reference_sources": [
+        {
+          "file": "Introduction to Operating Systems.pdf",
+          "page": "21"
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [],
+      "answerable": true,
+      "split": "regression",
+      "category": "definition",
+      "expected_evidence": "Abstracts one computer into multiple execution environments.; Environments appear to run on private computers.",
+      "origins": [
+        "tests/answer_cases.json:q09"
+      ]
+    },
+    {
+      "id": "answer_cases__q10",
+      "question": "What is clustering?",
+      "course": "Operating Systems",
+      "kind": "definition",
+      "expected_points": [
+        "Provides high availability through multiple monitored systems.",
+        "A surviving node can take over storage and restart applications after another fails."
+      ],
+      "reference_sources": [
+        {
+          "file": "Introduction to Operating Systems.pdf",
+          "page": "13"
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [
+        "Graceful degradation alone is the definition of clustering."
+      ],
+      "answerable": true,
+      "split": "regression",
+      "category": "definition",
+      "expected_evidence": "Provides high availability through multiple monitored systems.; A surviving node can take over storage and restart applications after another fails.",
+      "origins": [
+        "tests/answer_cases.json:q10"
+      ]
+    },
+    {
+      "id": "answer_cases__q11",
+      "question": "What is a multicore system?",
+      "course": "Operating Systems",
+      "kind": "definition",
+      "expected_points": [
+        "Multiple CPU cores on one chip, enabling more efficient communication."
+      ],
+      "reference_sources": [
+        {
+          "file": "Introduction to Operating Systems.pdf",
+          "page": "11"
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [],
+      "answerable": true,
+      "split": "regression",
+      "category": "definition",
+      "expected_evidence": "Multiple CPU cores on one chip, enabling more efficient communication.",
+      "origins": [
+        "tests/answer_cases.json:q11"
+      ]
+    },
+    {
+      "id": "answer_cases__q12",
+      "question": "What is virtualization, clustering, and a multicore system?",
+      "course": "Operating Systems",
+      "kind": "multipart",
+      "expected_points": [
+        "Explain virtualization as multiple execution environments.",
+        "Explain clustering as high availability and failover.",
+        "Explain multicore as multiple CPU cores on one chip."
+      ],
+      "reference_sources": [
+        {
+          "file": "Introduction to Operating Systems.pdf",
+          "page": "21"
+        },
+        {
+          "file": "Introduction to Operating Systems.pdf",
+          "page": "13"
+        },
+        {
+          "file": "Introduction to Operating Systems.pdf",
+          "page": "11"
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [],
+      "answerable": true,
+      "split": "regression",
+      "category": "multipart",
+      "expected_evidence": "Explain virtualization as multiple execution environments.; Explain clustering as high availability and failover.; Explain multicore as multiple CPU cores on one chip.",
+      "origins": [
+        "tests/answer_cases.json:q12"
+      ]
+    },
+    {
+      "id": "answer_cases__q13",
+      "question": "Compare asymmetric and symmetric clustering.",
+      "course": "Operating Systems",
+      "kind": "comparison",
+      "expected_points": [
+        "Asymmetric: standby host monitors the active host.",
+        "Symmetric: multiple active hosts monitor each other."
+      ],
+      "reference_sources": [
+        {
+          "file": "Introduction to Operating Systems.pdf",
+          "page": "14"
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [],
+      "answerable": true,
+      "split": "regression",
+      "category": "comparison",
+      "expected_evidence": "Asymmetric: standby host monitors the active host.; Symmetric: multiple active hosts monitor each other.",
+      "origins": [
+        "tests/answer_cases.json:q13"
+      ]
+    },
+    {
+      "id": "answer_cases__q15",
+      "question": "Why can SJF be unfair to long processes?",
+      "course": "Operating Systems",
+      "kind": "paraphrase",
+      "expected_points": [
+        "Long processes may wait indefinitely: starvation."
+      ],
+      "reference_sources": [
+        {
+          "file": "os_sample.txt",
+          "page": null
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [],
+      "answerable": true,
+      "split": "regression",
+      "category": "paraphrase",
+      "expected_evidence": "Long processes may wait indefinitely: starvation.",
+      "origins": [
+        "tests/answer_cases.json:q15"
+      ]
+    },
+    {
+      "question": "What is SJF?",
+      "kind": "definition",
+      "expected_points": [
+        "Shortest Job First selects the next process with the shortest estimated CPU burst.",
+        "Ordinary SJF is non-preemptive; SRTF is its preemptive variant."
+      ],
+      "reference_sources": [
+        {
+          "file": "os_sample.txt",
+          "page": null
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [
+        "Do not describe ordinary SJF as preemptive."
+      ],
+      "id": "baseline_cases__sjf_all",
+      "course": null,
+      "answerable": true,
+      "split": "regression",
+      "category": "definition",
+      "expected_evidence": "Shortest Job First selects the next process with the shortest estimated CPU burst.; Ordinary SJF is non-preemptive; SRTF is its preemptive variant.",
+      "origins": [
+        "tests/baseline_cases.json:sjf_all"
+      ]
+    },
+    {
+      "question": "What is SJF?",
+      "kind": "wrong_course",
+      "expected_points": [
+        "Decline: the selected Networking notes do not support an SJF definition."
+      ],
+      "reference_sources": [],
+      "history": [],
+      "unsupported_claims_to_check": [
+        "Do not describe ordinary SJF as preemptive."
+      ],
+      "id": "baseline_cases__sjf_networking",
+      "course": "Networking",
+      "answerable": false,
+      "split": "regression",
+      "category": "wrong_course",
+      "expected_evidence": "Decline: the selected Networking notes do not support an SJF definition.",
+      "origins": [
+        "tests/baseline_cases.json:sjf_networking"
+      ]
+    },
+    {
+      "id": "baseline_cases__bus_all",
+      "question": "What is a bus topology?",
+      "course": null,
+      "kind": "definition",
+      "expected_points": [
+        "Devices share a central cable."
+      ],
+      "reference_sources": [
+        {
+          "file": "networking summary.pdf",
+          "page": "6"
+        }
+      ],
+      "history": [],
+      "unsupported_claims_to_check": [],
+      "answerable": true,
+      "split": "regression",
+      "category": "definition",
+      "expected_evidence": "Devices share a central cable.",
+      "origins": [
+        "tests/baseline_cases.json:bus_all"
+      ]
+    },
+    {
+      "id": "baseline_cases__unsupported_all",
+      "question": "What is photosynthesis?",
+      "course": null,
+      "kind": "unsupported",
+      "expected_points": [
+        "Explicitly state that the selected notes do not support an answer."
+      ],
+      "reference_sources": [],
+      "history": [],
+      "unsupported_claims_to_check": [],
+      "answerable": false,
+      "split": "regression",
+      "category": "unsupported",
+      "expected_evidence": "Explicitly state that the selected notes do not support an answer.",
+      "origins": [
+        "tests/baseline_cases.json:unsupported_all"
+      ]
+    },
+    {
+      "id": "issue_cases__verdi_creator",
+      "file": "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf",
+      "question": "Was he a creator of bel canto",
+      "history": [
+        {
+          "role": "user",
+          "content": "What about Verdi?"
+        },
+        {
+          "role": "assistant",
+          "content": "Verdi was a popular opera composer."
+        }
+      ],
+      "expected": "Distinguish being influenced by bel canto from being named an early creator; do not assert Verdi created it.",
+      "course": "Music",
+      "answerable": true,
+      "split": "regression",
+      "category": "reported_issue",
+      "expected_evidence": "Distinguish being influenced by bel canto from being named an early creator; do not assert Verdi created it.",
+      "origins": [
+        "tests/issue_cases.json:verdi_creator"
+      ]
+    },
+    {
+      "id": "issue_cases__puccini_creator",
+      "file": "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf",
+      "question": "Was Puccini a creator of bel canto",
+      "history": [],
+      "expected": "Do not confuse influence with creation.",
+      "course": "Music",
+      "answerable": true,
+      "split": "regression",
+      "category": "reported_issue",
+      "expected_evidence": "Do not confuse influence with creation.",
+      "origins": [
+        "tests/issue_cases.json:puccini_creator"
+      ]
+    },
+    {
+      "id": "issue_cases__wagner_who",
+      "file": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+      "question": "who is Wagner",
+      "history": [],
+      "expected": "Explain his identity/role rather than only expanding Richard Wagner.",
+      "course": "Music",
+      "answerable": true,
+      "split": "regression",
+      "category": "reported_issue",
+      "expected_evidence": "Explain his identity/role rather than only expanding Richard Wagner.",
+      "origins": [
+        "tests/issue_cases.json:wagner_who"
+      ]
+    },
+    {
+      "id": "issue_cases__wagner_he",
+      "file": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+      "question": "what did he do or believe in",
+      "history": [
+        {
+          "role": "user",
+          "content": "who is Wagner"
+        },
+        {
+          "role": "assistant",
+          "content": "Wagner is Richard Wagner."
+        },
+        {
+          "role": "user",
+          "content": "who was he"
+        },
+        {
+          "role": "assistant",
+          "content": "He was Richard Wagner."
+        }
+      ],
+      "expected": "Retain Wagner as the topic and describe beliefs supported by his notes.",
+      "course": "Music",
+      "answerable": true,
+      "split": "regression",
+      "category": "reported_issue",
+      "expected_evidence": "Retain Wagner as the topic and describe beliefs supported by his notes.",
+      "origins": [
+        "tests/issue_cases.json:wagner_he"
+      ]
+    },
+    {
+      "id": "issue_cases__wagner_unique",
+      "file": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+      "question": "what is unique about him",
+      "history": [
+        {
+          "role": "user",
+          "content": "who is Wagner"
+        },
+        {
+          "role": "assistant",
+          "content": "Richard Wagner."
+        },
+        {
+          "role": "user",
+          "content": "what did he do or believe in"
+        },
+        {
+          "role": "assistant",
+          "content": "He believed his operas would revolutionize society."
+        }
+      ],
+      "expected": "Retain Wagner as topic; answer with supported distinctive characteristics.",
+      "course": "Music",
+      "answerable": true,
+      "split": "regression",
+      "category": "reported_issue",
+      "expected_evidence": "Retain Wagner as topic; answer with supported distinctive characteristics.",
+      "origins": [
+        "tests/issue_cases.json:wagner_unique"
+      ]
+    },
+    {
+      "id": "issue_cases__wotan_daughter",
+      "file": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+      "question": "who was wotan's daughter",
+      "history": [],
+      "expected": "Find the notes' father/daughter relationship if present; do not treat a retrieved-source label as proof.",
+      "course": "Music",
+      "answerable": true,
+      "split": "regression",
+      "category": "reported_issue",
+      "expected_evidence": "Find the notes' father/daughter relationship if present; do not treat a retrieved-source label as proof.",
+      "origins": [
+        "tests/issue_cases.json:wotan_daughter"
+      ]
+    },
+    {
+      "id": "issue_cases__wotan_father",
+      "file": "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf",
+      "question": "So who is her father",
+      "history": [
+        {
+          "role": "user",
+          "content": "Who is the leader of the Valkyries"
+        },
+        {
+          "role": "assistant",
+          "content": "The leader of the Valkyries is Brünnhilde."
+        }
+      ],
+      "expected": "Resolve the reference to the named Valkyrie and use the notes' father relationship if supplied.",
+      "course": "Music",
+      "answerable": true,
+      "split": "regression",
+      "category": "reported_issue",
+      "expected_evidence": "Resolve the reference to the named Valkyrie and use the notes' father relationship if supplied.",
+      "origins": [
+        "tests/issue_cases.json:wotan_father"
+      ]
+    },
+    {
+      "id": "issue_cases__livelock",
+      "file": "OS lecture 7-Deadlocks_25-1.pdf",
+      "question": "what about livelock",
+      "history": [
+        {
+          "role": "user",
+          "content": "what is a dynamic lock"
+        },
+        {
+          "role": "assistant",
+          "content": "The identities of these locks are determined at runtime."
+        }
+      ],
+      "expected": "Explain what livelock is, not only how to avoid it; avoid confusing it with dynamic locking.",
+      "course": "Operating Systems",
+      "answerable": true,
+      "split": "regression",
+      "category": "reported_issue",
+      "expected_evidence": "Explain what livelock is, not only how to avoid it; avoid confusing it with dynamic locking.",
+      "origins": [
+        "tests/issue_cases.json:livelock"
+      ]
+    }
+  ]
+}

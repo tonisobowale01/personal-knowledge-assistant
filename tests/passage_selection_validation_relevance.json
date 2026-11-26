@@ -1,0 +1,182 @@
+{
+  "capture_sha256": "0efa0fac4007bd85f401116c8b988fddcfb9b0466ca20611311c018b01ae2c0e",
+  "review_method": "Assistant-authored selected-passage relevance review using inspected source text and explicit topic mappings. No independent human grading. Graph-cycle examples and other pages of the Brahms concerto can support individual requested facts even when the predeclared complete-answer unit uses another page.",
+  "cases": {
+    "v01_interrupt_resume": {
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-19-chunk-20": "related",
+        "Introduction to Operating Systems.pdf-page-6-chunk-5": "direct",
+        "Introduction to Operating Systems.pdf-page-7-chunk-6": "direct",
+        "Introduction to Operating Systems.pdf-page-8-chunk-7": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-47-chunk-46": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-9-chunk-8": "irrelevant",
+        "os_sample.txt-page-unknown-chunk-2": "irrelevant"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v02_interrupt_priority": {
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-19-chunk-20": "related",
+        "Introduction to Operating Systems.pdf-page-6-chunk-5": "related",
+        "Introduction to Operating Systems.pdf-page-7-chunk-6": "related",
+        "Introduction to Operating Systems.pdf-page-8-chunk-7": "direct",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v03_connections": {
+      "passage_grades": {
+        "networking summary.pdf-page-1-chunk-0": "related",
+        "networking summary.pdf-page-1-chunk-1": "related",
+        "networking summary.pdf-page-11-chunk-16": "related",
+        "networking summary.pdf-page-2-chunk-2": "related",
+        "networking summary.pdf-page-4-chunk-5": "related",
+        "networking summary.pdf-page-5-chunk-6": "related",
+        "networking summary.pdf-page-8-chunk-12": "direct"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v04_tcp_followup": {
+      "passage_grades": {
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "related",
+        "networking summary.pdf-page-11-chunk-16": "related",
+        "networking summary.pdf-page-12-chunk-17": "direct",
+        "networking summary.pdf-page-3-chunk-4": "related",
+        "networking summary.pdf-page-4-chunk-5": "related",
+        "networking summary.pdf-page-9-chunk-13": "related"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v05_linker_loader": {
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-7-chunk-6": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-13-chunk-12": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-14-chunk-13": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-18-chunk-17": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4": "related"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v06_boot_configuration": {
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-17-chunk-18": "related",
+        "Introduction to Operating Systems.pdf-page-18-chunk-19": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-18-chunk-17": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-19-chunk-18": "irrelevant"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v07_graph_cycle": {
+      "passage_grades": {
+        "OS lecture 7-Deadlocks_25-1.pdf-page-11-chunk-10": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-13-chunk-12": "direct",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-14-chunk-13": "direct",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-16-chunk-15": "direct",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-39-chunk-38": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-40-chunk-39": "direct",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-41-chunk-40": "related"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v08_safety_algorithm": {
+      "passage_grades": {
+        "OS lecture 7-Deadlocks_25-1.pdf-page-34-chunk-33": "direct",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34": "direct",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-38-chunk-37": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-42-chunk-41": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-47-chunk-46": "irrelevant"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v09_hash_collision": {
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-22-chunk-23": "related",
+        "Introduction to Operating Systems.pdf-page-24-chunk-25": "direct",
+        "Introduction to Operating Systems.pdf-page-25-chunk-26": "direct",
+        "Introduction to Operating Systems.pdf-page-26-chunk-27": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-25-chunk-24": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-4-chunk-3": "irrelevant"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v10_joachim_concerto": {
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-10-chunk-9": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-4-chunk-3": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-7-chunk-6": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-8-chunk-7": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-9-chunk-8": "direct"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v11_dvorak_journey": {
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-11-chunk-10": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-12-chunk-11": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-15-chunk-14": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-16-chunk-15": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-19-chunk-18": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-2-chunk-1": "irrelevant"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v12_udp_tradeoff": {
+      "passage_grades": {
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "related",
+        "networking summary.pdf-page-11-chunk-16": "related",
+        "networking summary.pdf-page-12-chunk-17": "direct",
+        "networking summary.pdf-page-3-chunk-4": "related",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "related"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v13_wrong_course_linker": {
+      "passage_grades": {},
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v14_personal_mac": {
+      "passage_grades": {
+        "networking summary.pdf-page-1-chunk-0": "related",
+        "networking summary.pdf-page-10-chunk-15": "related",
+        "networking summary.pdf-page-11-chunk-16": "related",
+        "networking summary.pdf-page-2-chunk-2": "related",
+        "networking summary.pdf-page-2-chunk-3": "related",
+        "networking summary.pdf-page-3-chunk-4": "related",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v15_partial_hash": {
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-22-chunk-23": "related",
+        "Introduction to Operating Systems.pdf-page-24-chunk-25": "direct",
+        "Introduction to Operating Systems.pdf-page-25-chunk-26": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-11-chunk-10": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-9-chunk-8": "irrelevant"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    },
+    "v16_uefi_measurement": {
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-18-chunk-19": "related",
+        "Introduction to Operating Systems.pdf-page-6-chunk-5": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-9-chunk-8": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-47-chunk-46": "irrelevant",
+        "os_sample.txt-page-unknown-chunk-1": "irrelevant"
+      },
+      "notes": "Direct supplies at least one requested fact; related supplies topic background without the requested fact. Original pre-capture unit IDs still determine full completeness."
+    }
+  }
+}

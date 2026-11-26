@@ -1,0 +1,14 @@
+{
+  "frozen_utc": "2026-11-23T17:57:20.974453+00:00",
+  "candidate": "bounded_020",
+  "maximum_heading_adjustment": 0.2,
+  "distance_limit": 1.1,
+  "passage_limit": 5,
+  "tuning_allowed": false,
+  "sha256": {
+    "evaluation/frozen_bounded_heading_020.py": "ccf67db57dc6a0eedff22142e912dd31570522ee118266000fad72f07f888da9",
+    "evaluation/experiment_passage_selection.py": "ceac0beeea88c24d79a8f7d98c41e6cc4d5ee8a62ffea25b5c348aa477709adf",
+    "app/retrieval.py": "9105674bffcb2be61885a1a7b1b9603d33d6b0a9fef220866ffd880971265978",
+    "app/rag.py": "e509a34bad4fb123da8f621e19e42ac4df021465d00338845d45c378fd2ced25"
+  }
+}

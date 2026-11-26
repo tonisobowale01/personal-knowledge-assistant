@@ -1,13 +1,13 @@
 from contextlib import asynccontextmanager
-import json
-import logging
-from fastapi import FastAPI, HTTPException
-from app.rag import ask_question, stream_question, get_courses, get_documents, delete_document
+from fastapi import FastAPI, HTTPException, Request
+from app.rag import ask_question, async_stream_question, get_courses, get_documents, delete_document
+from app.streaming import response_events
 from pydantic import BaseModel, Field, field_validator
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi import UploadFile, File
 from pathlib import Path
-from ingest_notes import ingest_file
+from ingest_notes import ingest_documents
+from app.upload_validation import MAX_BYTES, UploadValidationError, create_preview, consume_preview, extract_document, validate_filename
 from fastapi import Form
 from fastapi.responses import FileResponse, StreamingResponse
 from starlette.concurrency import run_in_threadpool
@@ -73,33 +73,47 @@ def ask(request: QuestionRequest):
 
     return result
 
+async def read_note_upload(file):
+    try:
+        validate_filename(file.filename)
+        contents = await file.read(MAX_BYTES + 1)
+        if len(contents) > MAX_BYTES:
+            raise UploadValidationError("This file exceeds the 20 MB upload limit. Split it into smaller files.")
+        return contents
+    finally:
+        await file.close()
+
+
+@app.post("/upload/preview")
+async def preview_upload(file: UploadFile = File(...)):
+    try:
+        contents = await read_note_upload(file)
+        return await run_in_threadpool(create_preview, contents, file.filename)
+    except UploadValidationError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
 @app.post("/upload")
-async def upload_note(file: UploadFile = File(...), course: str = Form(...)):
-    notes_dir = NOTES_DIR
-    notes_dir.mkdir(parents=True, exist_ok=True)
-
-    # if not file.filename.lower().endswith(".pdf"):
-    #     return {
-    #         "error: "Only PDF files are supported right now",
-    #     }
-
-    file_path = note_path(file.filename)
-
-    contents = await file.read()
-
+async def upload_note(course: str = Form(...), file: UploadFile | None = File(None), preview_token: str | None = Form(None)):
+    course = course.strip()
+    if not course or len(course) > 200:
+        raise HTTPException(status_code=400, detail="Choose a course name between 1 and 200 characters.")
+    if bool(file) == bool(preview_token):
+        raise HTTPException(status_code=400, detail="Provide a file or a preview token, not both.")
+    try:
+        if preview_token:
+            contents, documents, report = await run_in_threadpool(consume_preview, preview_token)
+        else:
+            contents = await read_note_upload(file)
+            documents, report = await run_in_threadpool(extract_document, contents, file.filename)
+    except UploadValidationError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    file_path = note_path(report['filename'])
+    NOTES_DIR.mkdir(parents=True, exist_ok=True)
+    # Validation and extraction finish before an existing original can be replaced.
     file_path.write_bytes(contents)
-
-    print("Saved path:", file_path)
-    print("File exists:", file_path.exists())
-
-    # PDF parsing and embedding calls must not block the API's event loop.
-    chunk_count = await run_in_threadpool(ingest_file, file_path, course)
-
-    return {
-        "filename": file.filename,
-        "saved": True,
-        "chunks_stored": chunk_count
-    }
+    chunk_count = await run_in_threadpool(ingest_documents, documents, report['filename'], course)
+    return {"filename": report['filename'], "saved": True, "chunks_stored": chunk_count, "extraction": report}
 
 @app.get("/courses")
 def courses():
@@ -215,27 +229,16 @@ def preview_document(file_name: str):
 
 
 @app.post("/ask/stream")
-def ask_stream(request: QuestionRequest):
+def ask_stream(request: QuestionRequest, connection: Request):
     history = request.history
     if request.chat_id is not None:
         if get_chat(request.chat_id) is None:
             raise HTTPException(status_code=404, detail="Chat not found")
         history = [ChatMessage(role=row[0], content=row[1]) for row in get_messages(request.chat_id)]
 
-    def events():
-        stream = stream_question(request.question, course=request.course, history=history)
-        try:
-            for event in stream:
-                if event["type"] == "done" and request.chat_id is not None:
-                    # Save only a complete exchange, before acknowledging completion to the browser.
-                    add_exchange(request.chat_id, request.question, event["answer"])
-                yield json.dumps(event, ensure_ascii=False) + "\n"
-        except Exception:
-            logging.getLogger("uvicorn.error").exception("Streaming answer failed")
-            yield json.dumps({"type": "error", "message": "Could not finish the answer. Check the saved chat before retrying."}) + "\n"
-        finally:
-            if hasattr(stream, "close"):
-                stream.close()
-
-    return StreamingResponse(events(), media_type="application/x-ndjson",
+    def save_complete(event):
+        if request.chat_id is not None:
+            add_exchange(request.chat_id, request.question, event["answer"])
+    stream = async_stream_question(request.question, course=request.course, history=history)
+    return StreamingResponse(response_events(stream, connection.is_disconnected, save_complete), media_type="application/x-ndjson",
                              headers={"Cache-Control": "no-store", "X-Accel-Buffering": "no"})

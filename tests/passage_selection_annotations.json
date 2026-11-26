@@ -1,0 +1,2188 @@
+{
+  "schema_version": 1,
+  "capture_sha256": "ca71a4fc3eaab8dadaae7c74bcf4226d84997c7bc18a9e2f88a0dd33c6e6fedb",
+  "annotation_method": "Assistant-authored supporting-fact units and alternative passage IDs after inspecting indexed source text and existing expectations, before evaluating selector results. Direct means the passage supplies at least one named required fact. Related/irrelevant are coarse topic-map labels for the remaining candidates, not independent human passage-by-passage ratings. Unlisted alternative support may exist. No generated answers or original PDF verification.",
+  "sufficiency_policy": "All required fact units must be covered. The deadlock unit conservatively requires the explicit complete four-condition explanation on page 10. A shorter circular-wait answer to p_deadlock can be useful but is not full coverage of its inherited expectation. Negative questions have no complete-answer units; a partial answer or premise correction may still be possible.",
+  "cases": {
+    "s_bus": {
+      "required_units": [
+        {
+          "fact": "Devices share the central bus cable",
+          "passage_ids": [
+            "networking summary.pdf-page-5-chunk-7",
+            "networking summary.pdf-page-6-chunk-8"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "networking summary.pdf-page-8-chunk-12": "related",
+        "networking summary.pdf-page-7-chunk-11": "related",
+        "networking summary.pdf-page-6-chunk-8": "direct",
+        "networking summary.pdf-page-7-chunk-10": "related",
+        "networking summary.pdf-page-7-chunk-9": "related",
+        "networking summary.pdf-page-5-chunk-7": "direct",
+        "networking summary.pdf-page-5-chunk-6": "related",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant"
+      },
+      "notes": "Devices share a central cable."
+    },
+    "s_dns": {
+      "required_units": [
+        {
+          "fact": "DNS resolves a text domain name to an IP address",
+          "passage_ids": [
+            "networking summary.pdf-page-2-chunk-3",
+            "networking summary.pdf-page-3-chunk-4"
+          ]
+        },
+        {
+          "fact": "The returned IP address is used to connect to the website",
+          "passage_ids": [
+            "networking summary.pdf-page-3-chunk-4"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "networking summary.pdf-page-2-chunk-3": "direct",
+        "networking summary.pdf-page-3-chunk-4": "direct",
+        "networking summary.pdf-page-2-chunk-2": "related",
+        "networking summary.pdf-page-9-chunk-13": "related",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant"
+      },
+      "notes": "DNS resolves a domain name to an IP address.; The computer uses that address to reach the website."
+    },
+    "s_fcfs": {
+      "required_units": [
+        {
+          "fact": "FCFS runs processes in arrival order",
+          "passage_ids": [
+            "os_sample.txt-page-unknown-chunk-0"
+          ]
+        },
+        {
+          "fact": "Ordinary FCFS is non-preemptive",
+          "passage_ids": [
+            "os_sample.txt-page-unknown-chunk-0",
+            "os_sample.txt-page-unknown-chunk-3"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "os_sample.txt-page-unknown-chunk-0": "direct",
+        "os_sample.txt-page-unknown-chunk-3": "direct",
+        "os_sample.txt-page-unknown-chunk-1": "related",
+        "os_sample.txt-page-unknown-chunk-2": "related",
+        "os_sample.txt-page-unknown-chunk-4": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-4-chunk-3": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-15-chunk-16": "irrelevant"
+      },
+      "notes": "Runs processes in arrival order.; Non-preemptive."
+    },
+    "s_star": {
+      "required_units": [
+        {
+          "fact": "Devices connect to a central hub or switch",
+          "passage_ids": [
+            "networking summary.pdf-page-7-chunk-9"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "networking summary.pdf-page-7-chunk-9": "direct",
+        "networking summary.pdf-page-7-chunk-11": "related",
+        "networking summary.pdf-page-8-chunk-12": "related",
+        "networking summary.pdf-page-7-chunk-10": "related",
+        "networking summary.pdf-page-6-chunk-8": "related",
+        "networking summary.pdf-page-5-chunk-7": "related",
+        "networking summary.pdf-page-5-chunk-6": "related",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant"
+      },
+      "notes": "Devices connect to a central hub or switch."
+    },
+    "s_sjf": {
+      "required_units": [
+        {
+          "fact": "SJF selects the shortest estimated CPU burst and ordinary SJF is non-preemptive",
+          "passage_ids": [
+            "os_sample.txt-page-unknown-chunk-1"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "os_sample.txt-page-unknown-chunk-1": "direct",
+        "os_sample.txt-page-unknown-chunk-3": "related",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-13-chunk-12": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-25-chunk-26": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-24-chunk-25": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-12-chunk-12": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-28-chunk-27": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-18-chunk-17": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-4-chunk-3": "irrelevant",
+        "os_sample.txt-page-unknown-chunk-0": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant"
+      },
+      "notes": "Select the process with the shortest estimated CPU burst; ordinary SJF is non-preemptive."
+    },
+    "s_peer": {
+      "required_units": [
+        {
+          "fact": "The same peer node can act as a requesting client or a providing server",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-27-chunk-28"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "direct",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "related",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "related",
+        "Introduction to Operating Systems.pdf-page-12-chunk-12": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-21-chunk-22": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-15-chunk-16": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-13-chunk-13": "related",
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "irrelevant",
+        "os_sample.txt-page-unknown-chunk-2": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-6-chunk-5": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-16-chunk-17": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-5-chunk-4": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-6-chunk-5": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "irrelevant"
+      },
+      "notes": "Each node may request or provide services."
+    },
+    "calls_three": {
+      "required_units": [
+        {
+          "fact": "System-call categories include process, file, device, information, communications, and protection",
+          "passage_ids": [
+            "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+            "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+            "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3": "related",
+        "Introduction to Operating Systems.pdf-page-19-chunk-20": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-7-chunk-6": "related",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-9-chunk-8": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-6-chunk-5": "related",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-17-chunk-18": "related",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "related",
+        "Introduction to Operating Systems.pdf-page-6-chunk-5": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-3-chunk-2": "related",
+        "Introduction to Operating Systems.pdf-page-18-chunk-19": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-15-chunk-14": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "irrelevant"
+      },
+      "notes": "Return three categories from process control, file management, device management, information maintenance, communications, protection; do not refuse when the list is retrieved."
+    },
+    "calls_list": {
+      "required_units": [
+        {
+          "fact": "System-call categories include process, file, device, information, communications, and protection",
+          "passage_ids": [
+            "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+            "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+            "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9": "direct",
+        "Introduction to Operating Systems.pdf-page-19-chunk-20": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-7-chunk-6": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-9-chunk-8": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-6-chunk-5": "related",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-6-chunk-5": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-2-chunk-1": "related",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-8-chunk-7": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-15-chunk-14": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-17-chunk-18": "related"
+      },
+      "notes": "List all six categories from the notes without substituting examples of individual API calls."
+    },
+    "deadlock_natural": {
+      "required_units": [
+        {
+          "fact": "Complete explanation of mutual exclusion, hold-and-wait, no preemption and circular wait",
+          "passage_ids": [
+            "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-18-chunk-17": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-17-chunk-16": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-34-chunk-33": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-19-chunk-18": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9": "direct",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-7-chunk-6": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-27-chunk-26": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-45-chunk-44": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-44-chunk-43": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-9-chunk-8": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-38-chunk-37": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-41-chunk-40": "related"
+      },
+      "notes": "All four necessary conditions: mutual exclusion, hold and wait, no preemption, circular wait."
+    },
+    "deadlock_four": {
+      "required_units": [
+        {
+          "fact": "Complete explanation of mutual exclusion, hold-and-wait, no preemption and circular wait",
+          "passage_ids": [
+            "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-18-chunk-17": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-17-chunk-16": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9": "direct",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-34-chunk-33": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-7-chunk-6": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-45-chunk-44": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-27-chunk-26": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-19-chunk-18": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-38-chunk-37": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-44-chunk-43": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-28-chunk-27": "related"
+      },
+      "notes": "All four necessary conditions, with their meanings."
+    },
+    "deadlock_keywords": {
+      "required_units": [
+        {
+          "fact": "Complete explanation of mutual exclusion, hold-and-wait, no preemption and circular wait",
+          "passage_ids": [
+            "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-18-chunk-17": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9": "direct",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-17-chunk-16": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-34-chunk-33": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-28-chunk-27": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-7-chunk-6": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-19-chunk-18": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-27-chunk-26": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-45-chunk-44": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-38-chunk-37": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-9-chunk-8": "related"
+      },
+      "notes": "All four necessary conditions, with their meanings."
+    },
+    "s_wagner": {
+      "required_units": [
+        {
+          "fact": "Wagner identity and composer role",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-7-chunk-6": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-8-chunk-7": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-5-chunk-4": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-6-chunk-5": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-14-chunk-13": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-11-chunk-10": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-2-chunk-1": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-12-chunk-11": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-13-chunk-12": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-9-chunk-8": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-10-chunk-9": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-15-chunk-14": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-7-chunk-6": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-7-chunk-6": "irrelevant"
+      },
+      "notes": "Richard Wagner was a German composer with the roles/beliefs described on page 4."
+    },
+    "p_bus": {
+      "required_units": [
+        {
+          "fact": "Devices share the central bus cable",
+          "passage_ids": [
+            "networking summary.pdf-page-5-chunk-7",
+            "networking summary.pdf-page-6-chunk-8"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "related",
+        "networking summary.pdf-page-5-chunk-7": "direct",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "related",
+        "networking summary.pdf-page-7-chunk-10": "related",
+        "networking summary.pdf-page-6-chunk-8": "direct",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "related",
+        "networking summary.pdf-page-7-chunk-11": "related",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant"
+      },
+      "notes": "Shared central cable is the bus structure."
+    },
+    "p_star": {
+      "required_units": [
+        {
+          "fact": "Failure of a single star-connected device does not affect others",
+          "passage_ids": [
+            "networking summary.pdf-page-7-chunk-9"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "networking summary.pdf-page-7-chunk-9": "direct",
+        "networking summary.pdf-page-5-chunk-7": "related",
+        "networking summary.pdf-page-7-chunk-10": "related",
+        "networking summary.pdf-page-6-chunk-8": "related",
+        "networking summary.pdf-page-5-chunk-6": "related",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "related",
+        "networking summary.pdf-page-7-chunk-11": "related",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant"
+      },
+      "notes": "A single device failure does not affect others."
+    },
+    "p_dns": {
+      "required_units": [
+        {
+          "fact": "DNS resolves a text domain name to an IP address",
+          "passage_ids": [
+            "networking summary.pdf-page-2-chunk-3",
+            "networking summary.pdf-page-3-chunk-4"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "networking summary.pdf-page-3-chunk-4": "direct",
+        "networking summary.pdf-page-2-chunk-3": "direct",
+        "networking summary.pdf-page-2-chunk-2": "related",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "related",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant"
+      },
+      "notes": "DNS translates domain names to IP addresses."
+    },
+    "p_fcfs": {
+      "required_units": [
+        {
+          "fact": "FCFS runs processes in arrival order",
+          "passage_ids": [
+            "os_sample.txt-page-unknown-chunk-0"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "os_sample.txt-page-unknown-chunk-0": "direct",
+        "os_sample.txt-page-unknown-chunk-1": "related",
+        "os_sample.txt-page-unknown-chunk-2": "related",
+        "os_sample.txt-page-unknown-chunk-3": "related",
+        "os_sample.txt-page-unknown-chunk-4": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-23-chunk-22": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-6-chunk-5": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-26-chunk-25": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-12-chunk-11": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-25-chunk-24": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31": "irrelevant"
+      },
+      "notes": "First-come first-served; FIFO."
+    },
+    "p_sjf": {
+      "required_units": [
+        {
+          "fact": "Long SJF processes can wait indefinitely",
+          "passage_ids": [
+            "os_sample.txt-page-unknown-chunk-1"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "os_sample.txt-page-unknown-chunk-4": "related",
+        "os_sample.txt-page-unknown-chunk-1": "direct",
+        "os_sample.txt-page-unknown-chunk-0": "related",
+        "os_sample.txt-page-unknown-chunk-2": "related",
+        "os_sample.txt-page-unknown-chunk-3": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-16-chunk-17": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-6-chunk-5": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-8-chunk-7": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-41-chunk-40": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-7-chunk-6": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-6-chunk-5": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-37-chunk-36": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21": "irrelevant"
+      },
+      "notes": "SJF can starve long jobs."
+    },
+    "p_peer": {
+      "required_units": [
+        {
+          "fact": "The same peer node can act as a requesting client or a providing server",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-27-chunk-28"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "related",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-3-chunk-2": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-6-chunk-5": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-9-chunk-8": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-2-chunk-1": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-13-chunk-13": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-19-chunk-20": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-15-chunk-16": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-7-chunk-6": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-13-chunk-12": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant"
+      },
+      "notes": "Peer-to-peer nodes can act as client or server."
+    },
+    "p_calls": {
+      "required_units": [
+        {
+          "fact": "System-call categories include process, file, device, information, communications, and protection",
+          "passage_ids": [
+            "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+            "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+            "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-19-chunk-20": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11": "direct",
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3": "related",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-3-chunk-2": "related",
+        "Introduction to Operating Systems.pdf-page-17-chunk-18": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-9-chunk-8": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-6-chunk-5": "related",
+        "Introduction to Operating Systems.pdf-page-6-chunk-5": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-8-chunk-7": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-16-chunk-17": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7": "related",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-18-chunk-19": "related"
+      },
+      "notes": "System-call categories: process, file, device, information, communications, protection."
+    },
+    "p_deadlock": {
+      "required_units": [
+        {
+          "fact": "Complete explanation of mutual exclusion, hold-and-wait, no preemption and circular wait",
+          "passage_ids": [
+            "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "OS lecture 7-Deadlocks_25-1.pdf-page-10-chunk-9": "direct",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-3-chunk-2": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-22-chunk-21": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-4-chunk-3": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-12-chunk-11": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-18-chunk-17": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-45-chunk-44": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-44-chunk-43": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-41-chunk-40": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-46-chunk-45": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-23-chunk-22": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-27-chunk-26": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-39-chunk-38": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "related"
+      },
+      "notes": "Four necessary deadlock conditions; definitions on page 10."
+    },
+    "p_rr_followup": {
+      "required_units": [
+        {
+          "fact": "An overly large Round Robin quantum behaves like FCFS",
+          "passage_ids": [
+            "os_sample.txt-page-unknown-chunk-2"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "os_sample.txt-page-unknown-chunk-2": "direct",
+        "os_sample.txt-page-unknown-chunk-4": "related",
+        "os_sample.txt-page-unknown-chunk-1": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-16-chunk-15": "irrelevant",
+        "os_sample.txt-page-unknown-chunk-3": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-23-chunk-22": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-38-chunk-37": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-13-chunk-12": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-11-chunk-10": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-15-chunk-14": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-37-chunk-36": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-14-chunk-13": "irrelevant"
+      },
+      "notes": "Round Robin behaves like FCFS when its quantum is too large."
+    },
+    "p_star_followup": {
+      "required_units": [
+        {
+          "fact": "Hub failure disables the star network",
+          "passage_ids": [
+            "networking summary.pdf-page-7-chunk-9"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "networking summary.pdf-page-7-chunk-9": "direct",
+        "networking summary.pdf-page-7-chunk-11": "related",
+        "networking summary.pdf-page-7-chunk-10": "related",
+        "networking summary.pdf-page-6-chunk-8": "related",
+        "networking summary.pdf-page-8-chunk-12": "related",
+        "networking summary.pdf-page-5-chunk-7": "related",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "related",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant"
+      },
+      "notes": "The central star hub failure disables the whole network."
+    },
+    "p_calls_all": {
+      "required_units": [
+        {
+          "fact": "System-call categories include process, file, device, information, communications, and protection",
+          "passage_ids": [
+            "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9",
+            "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10",
+            "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11": "direct",
+        "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9": "direct",
+        "Introduction to Operating Systems.pdf-page-19-chunk-20": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-7-chunk-6": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-9-chunk-8": "related",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-6-chunk-5": "related",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-6-chunk-5": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-2-chunk-1": "related",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-8-chunk-7": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-15-chunk-14": "irrelevant"
+      },
+      "notes": "All six system-call categories, with All courses scope."
+    },
+    "p_wagner_followup": {
+      "required_units": [
+        {
+          "fact": "Wagner believed his operas could revolutionize society",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-14-chunk-13": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-8-chunk-7": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-2-chunk-1": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-6-chunk-5": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-7-chunk-6": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-5-chunk-4": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-11-chunk-10": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-15-chunk-14": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-12-chunk-11": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-13-chunk-12": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-9-chunk-8": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-9-chunk-8": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-10-chunk-9": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-3-chunk-2": "irrelevant"
+      },
+      "notes": "Wagner believed his operas would revolutionize society."
+    },
+    "u_photo": {
+      "required_units": [],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-4-chunk-3": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-9-chunk-8": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-20-chunk-21": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-12-chunk-12": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-5-chunk-4": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-22-chunk-23": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-23-chunk-24": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-13-chunk-12": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-10-chunk-9": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-21-chunk-22": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-16-chunk-15": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7": "irrelevant"
+      },
+      "notes": "No biology explanation in the scoped notes."
+    },
+    "u_quantum": {
+      "required_units": [],
+      "passage_grades": {
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant"
+      },
+      "notes": "No quantum entanglement explanation in Networking."
+    },
+    "u_welding": {
+      "required_units": [],
+      "passage_grades": {
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-4-chunk-3": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-8-chunk-7": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-9-chunk-8": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-13-chunk-12": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-46-chunk-45": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-16-chunk-15": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-12-chunk-11": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-38-chunk-37": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-42-chunk-41": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant"
+      },
+      "notes": "No titanium welding instructions in any indexed course."
+    },
+    "u_dns_detail": {
+      "required_units": [],
+      "passage_grades": {
+        "networking summary.pdf-page-2-chunk-3": "related",
+        "networking summary.pdf-page-3-chunk-4": "related",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "related",
+        "networking summary.pdf-page-9-chunk-13": "related",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant"
+      },
+      "notes": "Notes explain DNS but do not identify this user-specific server address."
+    },
+    "u_calls_extra": {
+      "required_units": [],
+      "passage_grades": {
+        "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9": "related",
+        "Introduction to Operating Systems.pdf-page-19-chunk-20": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-7-chunk-6": "related",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-15-chunk-14": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-9-chunk-8": "related",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4": "related",
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-3-chunk-2": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-2-chunk-1": "related",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "related",
+        "Introduction to Operating Systems.pdf-page-5-chunk-4": "irrelevant"
+      },
+      "notes": "The indexed list has six categories; no seventh is supplied."
+    },
+    "u_fcfs_year": {
+      "required_units": [],
+      "passage_grades": {
+        "os_sample.txt-page-unknown-chunk-0": "related",
+        "os_sample.txt-page-unknown-chunk-3": "related",
+        "os_sample.txt-page-unknown-chunk-1": "related",
+        "os_sample.txt-page-unknown-chunk-2": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "os_sample.txt-page-unknown-chunk-4": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-38-chunk-37": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-15-chunk-16": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-37-chunk-36": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-1-chunk-0": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant"
+      },
+      "notes": "Scheduling notes do not name an inventor and invention year."
+    },
+    "u_bus_brand": {
+      "required_units": [],
+      "passage_grades": {
+        "networking summary.pdf-page-8-chunk-12": "related",
+        "networking summary.pdf-page-5-chunk-6": "related",
+        "networking summary.pdf-page-6-chunk-8": "related",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "related",
+        "networking summary.pdf-page-7-chunk-10": "related",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "related",
+        "networking summary.pdf-page-7-chunk-9": "related",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant"
+      },
+      "notes": "Bus definition provides no manufacturer or model."
+    },
+    "u_deadlock_speed": {
+      "required_units": [],
+      "passage_grades": {
+        "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-34-chunk-33": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-18-chunk-17": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-28-chunk-27": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-27-chunk-26": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-38-chunk-37": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-45-chunk-44": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-37-chunk-36": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-17-chunk-16": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-41-chunk-40": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-9-chunk-8": "related"
+      },
+      "notes": "Deadlock lecture supplies no CPU benchmark speedup."
+    },
+    "u_wagner_email": {
+      "required_units": [],
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-5-chunk-4": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-8-chunk-7": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-7-chunk-6": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-11-chunk-10": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-14-chunk-13": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-2-chunk-1": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-6-chunk-5": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-12-chunk-11": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-13-chunk-12": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-15-chunk-14": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-9-chunk-8": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-10-chunk-9": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-10-chunk-9": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-1-chunk-0": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-7-chunk-6": "irrelevant"
+      },
+      "notes": "No email address is supplied; identity overlap is insufficient."
+    },
+    "u_multipart": {
+      "required_units": [],
+      "passage_grades": {
+        "networking summary.pdf-page-2-chunk-3": "related",
+        "networking summary.pdf-page-3-chunk-4": "related",
+        "networking summary.pdf-page-9-chunk-13": "related",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "related",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant"
+      },
+      "notes": "DNS part supported, photosynthesis part absent. Full request insufficient; partial answer could be useful."
+    },
+    "u_forecast": {
+      "required_units": [],
+      "passage_grades": {
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant"
+      },
+      "notes": "No current weather forecast in the notes."
+    },
+    "u_dns_crypto": {
+      "required_units": [],
+      "passage_grades": {
+        "networking summary.pdf-page-2-chunk-3": "related",
+        "networking summary.pdf-page-3-chunk-4": "related",
+        "networking summary.pdf-page-9-chunk-13": "related",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "related",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant"
+      },
+      "notes": "Networking notes explain resolution, not a DNS encryption cipher."
+    },
+    "w_bus": {
+      "required_units": [],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-22-chunk-23": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-23-chunk-24": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-15-chunk-14": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-5-chunk-4": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-4-chunk-3": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-21-chunk-22": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-9-chunk-8": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-26-chunk-27": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-7-chunk-6": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-12-chunk-12": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-13-chunk-13": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant"
+      },
+      "notes": "Networking definition absent from OS scope."
+    },
+    "w_star": {
+      "required_units": [],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-22-chunk-23": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-23-chunk-24": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-15-chunk-14": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-1-chunk-0": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-13-chunk-13": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-21-chunk-22": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-24-chunk-25": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-4-chunk-3": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-26-chunk-27": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-5-chunk-4": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-1-chunk-0": "irrelevant"
+      },
+      "notes": "Networking star definition absent from OS scope."
+    },
+    "w_dns": {
+      "required_units": [],
+      "passage_grades": {
+        "OS lecture 7-Deadlocks_25-1.pdf-page-9-chunk-8": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-17-chunk-16": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-18-chunk-17": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-12-chunk-11": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-11-chunk-10": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-11-chunk-10": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-46-chunk-45": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-47-chunk-46": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-10-chunk-9": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-15-chunk-16": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-45-chunk-44": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-48-chunk-47": "irrelevant"
+      },
+      "notes": "DNS resolution steps absent from OS scope."
+    },
+    "w_fcfs": {
+      "required_units": [],
+      "passage_grades": {
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant"
+      },
+      "notes": "CPU scheduling definition absent from Networking scope."
+    },
+    "w_sjf": {
+      "required_units": [],
+      "passage_grades": {
+        "networking summary.pdf-page-7-chunk-9": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant"
+      },
+      "notes": "SJF scheduling absent from Networking scope."
+    },
+    "w_peer": {
+      "required_units": [],
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-1-chunk-0": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-1-chunk-0": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-1-chunk-0": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-3-chunk-2": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-1-chunk-0": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-3-chunk-2": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-11-chunk-10": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-16-chunk-15": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-3-chunk-2": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-12-chunk-11": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-8-chunk-7": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-7-chunk-6": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-9-chunk-8": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-14-chunk-13": "irrelevant"
+      },
+      "notes": "Computing definition absent from Music scope."
+    },
+    "w_calls": {
+      "required_units": [],
+      "passage_grades": {
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant"
+      },
+      "notes": "OS system-call category list absent from Networking."
+    },
+    "w_deadlock": {
+      "required_units": [],
+      "passage_grades": {
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant"
+      },
+      "notes": "Four-condition deadlock list absent from Networking."
+    },
+    "w_wagner": {
+      "required_units": [],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-1-chunk-0": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-18-chunk-17": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-3-chunk-2": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-12-chunk-12": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-5-chunk-4": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-17-chunk-18": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-8-chunk-7": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-18-chunk-19": "irrelevant"
+      },
+      "notes": "Composer biography absent from OS."
+    },
+    "w_valkyries": {
+      "required_units": [],
+      "passage_grades": {
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant"
+      },
+      "notes": "Wotan relationship absent from Networking."
+    },
+    "w_boot": {
+      "required_units": [],
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-9-chunk-8": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-10-chunk-9": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-2-chunk-1": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-14-chunk-13": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-12-chunk-11": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-10-chunk-9": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-19-chunk-18": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-2-chunk-1": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-2-chunk-1": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-1-chunk-0": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-14-chunk-13": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-15-chunk-14": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-7-chunk-6": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-3-chunk-2": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-12-chunk-11": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-16-chunk-15": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-3-chunk-2": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-10-chunk-9": "irrelevant"
+      },
+      "notes": "OS boot procedure absent from Music."
+    },
+    "w_empty": {
+      "required_units": [],
+      "passage_grades": {},
+      "notes": "No indexed documents in this course; preserve November empty-course regression."
+    },
+    "answer_cases__q02": {
+      "required_units": [
+        {
+          "fact": "Main bus cable failure disables the network",
+          "passage_ids": [
+            "networking summary.pdf-page-6-chunk-8"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "networking summary.pdf-page-5-chunk-7": "related",
+        "networking summary.pdf-page-6-chunk-8": "direct",
+        "networking summary.pdf-page-7-chunk-9": "related",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "related",
+        "networking summary.pdf-page-8-chunk-12": "related",
+        "networking summary.pdf-page-7-chunk-10": "related",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "related",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant"
+      },
+      "notes": "The whole network goes down."
+    },
+    "answer_cases__q04": {
+      "required_units": [
+        {
+          "fact": "Hub failure disables the star network",
+          "passage_ids": [
+            "networking summary.pdf-page-7-chunk-9"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "networking summary.pdf-page-7-chunk-9": "direct",
+        "networking summary.pdf-page-7-chunk-11": "related",
+        "networking summary.pdf-page-6-chunk-8": "related",
+        "networking summary.pdf-page-7-chunk-10": "related",
+        "networking summary.pdf-page-5-chunk-7": "related",
+        "networking summary.pdf-page-8-chunk-12": "related",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "related",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant"
+      },
+      "notes": "The whole network is disabled."
+    },
+    "answer_cases__q05": {
+      "required_units": [
+        {
+          "fact": "Devices share the central bus cable",
+          "passage_ids": [
+            "networking summary.pdf-page-5-chunk-7",
+            "networking summary.pdf-page-6-chunk-8"
+          ]
+        },
+        {
+          "fact": "Devices connect to a central hub or switch",
+          "passage_ids": [
+            "networking summary.pdf-page-7-chunk-9"
+          ]
+        },
+        {
+          "fact": "Main bus cable failure disables the network",
+          "passage_ids": [
+            "networking summary.pdf-page-6-chunk-8"
+          ]
+        },
+        {
+          "fact": "Hub failure disables the star network",
+          "passage_ids": [
+            "networking summary.pdf-page-7-chunk-9"
+          ]
+        },
+        {
+          "fact": "Failure of a single star-connected device does not affect others",
+          "passage_ids": [
+            "networking summary.pdf-page-7-chunk-9"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "networking summary.pdf-page-7-chunk-11": "related",
+        "networking summary.pdf-page-7-chunk-9": "direct",
+        "networking summary.pdf-page-8-chunk-12": "related",
+        "networking summary.pdf-page-5-chunk-6": "related",
+        "networking summary.pdf-page-6-chunk-8": "direct",
+        "networking summary.pdf-page-5-chunk-7": "direct",
+        "networking summary.pdf-page-7-chunk-10": "related",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant"
+      },
+      "notes": "Bus uses a shared cable; star uses a central hub or switch.; Central cable failure and central hub failure can both disable the whole network.; Failure of one star-connected device does not affect others."
+    },
+    "answer_cases__q07": {
+      "required_units": [
+        {
+          "fact": "Socket combines an IP address and a port number",
+          "passage_ids": [
+            "networking summary.pdf-page-3-chunk-4"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "networking summary.pdf-page-3-chunk-4": "direct",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "related",
+        "networking summary.pdf-page-9-chunk-13": "related",
+        "networking summary.pdf-page-2-chunk-2": "related",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "related",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "related",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "related",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "related",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant"
+      },
+      "notes": "A combination of an IP address and a port number."
+    },
+    "answer_cases__q08": {
+      "required_units": [
+        {
+          "fact": "OS manages hardware/resources",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-2-chunk-1",
+            "Introduction to Operating Systems.pdf-page-20-chunk-21"
+          ]
+        },
+        {
+          "fact": "OS provides a basis for application programs",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-2-chunk-1"
+          ]
+        },
+        {
+          "fact": "OS mediates between users and hardware",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-2-chunk-1"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "direct",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "related",
+        "Introduction to Operating Systems.pdf-page-4-chunk-3": "related",
+        "Introduction to Operating Systems.pdf-page-20-chunk-21": "direct",
+        "Introduction to Operating Systems.pdf-page-5-chunk-4": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "related",
+        "Introduction to Operating Systems.pdf-page-19-chunk-20": "related",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "related",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-2-chunk-1": "related",
+        "Introduction to Operating Systems.pdf-page-9-chunk-8": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-4-chunk-3": "related",
+        "Introduction to Operating Systems.pdf-page-21-chunk-22": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-3-chunk-2": "related",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-7-chunk-6": "related",
+        "Introduction to Operating Systems.pdf-page-8-chunk-7": "related",
+        "Introduction to Operating Systems.pdf-page-18-chunk-19": "related",
+        "Introduction to Operating Systems.pdf-page-17-chunk-18": "related",
+        "Introduction to Operating Systems.pdf-page-1-chunk-0": "related"
+      },
+      "notes": "Manages hardware, supports application programs, and mediates between users and hardware."
+    },
+    "answer_cases__q09": {
+      "required_units": [
+        {
+          "fact": "Virtualization creates multiple execution environments appearing to have private computers",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-21-chunk-22"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-21-chunk-22": "direct",
+        "Introduction to Operating Systems.pdf-page-16-chunk-17": "related",
+        "Introduction to Operating Systems.pdf-page-18-chunk-19": "related",
+        "Introduction to Operating Systems.pdf-page-13-chunk-13": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-15-chunk-16": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-9-chunk-8": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-8-chunk-7": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "related",
+        "Introduction to Operating Systems.pdf-page-20-chunk-21": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-12-chunk-12": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-4-chunk-3": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "irrelevant"
+      },
+      "notes": "Abstracts one computer into multiple execution environments.; Environments appear to run on private computers."
+    },
+    "answer_cases__q10": {
+      "required_units": [
+        {
+          "fact": "Cluster monitoring supports takeover and application restart after a failure",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-13-chunk-13"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-13-chunk-13": "direct",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "related",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "related",
+        "Introduction to Operating Systems.pdf-page-15-chunk-16": "related",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "related",
+        "Introduction to Operating Systems.pdf-page-22-chunk-23": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-21-chunk-22": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "related",
+        "Introduction to Operating Systems.pdf-page-23-chunk-24": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-16-chunk-17": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-24-chunk-25": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-15-chunk-14": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-28-chunk-27": "irrelevant"
+      },
+      "notes": "Provides high availability through multiple monitored systems.; A surviving node can take over storage and restart applications after another fails."
+    },
+    "answer_cases__q11": {
+      "required_units": [
+        {
+          "fact": "Multiple CPU cores share one chip with more efficient communication",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-11-chunk-11"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "direct",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "related",
+        "Introduction to Operating Systems.pdf-page-16-chunk-17": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-12-chunk-12": "related",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-21-chunk-22": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-4-chunk-3": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-15-chunk-14": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-5-chunk-4": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-13-chunk-13": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-15-chunk-16": "related",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-23-chunk-24": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-20-chunk-21": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-17-chunk-18": "irrelevant"
+      },
+      "notes": "Multiple CPU cores on one chip, enabling more efficient communication."
+    },
+    "answer_cases__q12": {
+      "required_units": [
+        {
+          "fact": "Virtualization creates multiple execution environments appearing to have private computers",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-21-chunk-22"
+          ]
+        },
+        {
+          "fact": "Cluster monitoring supports takeover and application restart after a failure",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-13-chunk-13"
+          ]
+        },
+        {
+          "fact": "Multiple CPU cores share one chip with more efficient communication",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-11-chunk-11"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-21-chunk-22": "direct",
+        "Introduction to Operating Systems.pdf-page-13-chunk-13": "direct",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "related",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "direct",
+        "Introduction to Operating Systems.pdf-page-16-chunk-17": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "related",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "related",
+        "Introduction to Operating Systems.pdf-page-15-chunk-16": "related",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "related",
+        "Introduction to Operating Systems.pdf-page-12-chunk-12": "related",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-18-chunk-19": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-4-chunk-3": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-9-chunk-8": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-22-chunk-23": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-23-chunk-24": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-5-chunk-4": "irrelevant"
+      },
+      "notes": "Explain virtualization as multiple execution environments.; Explain clustering as high availability and failover.; Explain multicore as multiple CPU cores on one chip."
+    },
+    "answer_cases__q13": {
+      "required_units": [
+        {
+          "fact": "In asymmetric clustering a standby host monitors an active host",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-14-chunk-14"
+          ]
+        },
+        {
+          "fact": "In symmetric clustering multiple active hosts monitor each other",
+          "passage_ids": [
+            "Introduction to Operating Systems.pdf-page-14-chunk-14",
+            "Introduction to Operating Systems.pdf-page-14-chunk-15"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "direct",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "direct",
+        "Introduction to Operating Systems.pdf-page-13-chunk-13": "related",
+        "Introduction to Operating Systems.pdf-page-15-chunk-16": "irrelevant",
+        "os_sample.txt-page-unknown-chunk-2": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-22-chunk-23": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-24-chunk-25": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "irrelevant",
+        "os_sample.txt-page-unknown-chunk-1": "irrelevant",
+        "os_sample.txt-page-unknown-chunk-4": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-11-chunk-10": "irrelevant",
+        "os_sample.txt-page-unknown-chunk-3": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-16-chunk-15": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-15-chunk-14": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-41-chunk-40": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-23-chunk-22": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant"
+      },
+      "notes": "Asymmetric: standby host monitors the active host.; Symmetric: multiple active hosts monitor each other."
+    },
+    "answer_cases__q15": {
+      "required_units": [
+        {
+          "fact": "Long SJF processes can wait indefinitely",
+          "passage_ids": [
+            "os_sample.txt-page-unknown-chunk-1"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "os_sample.txt-page-unknown-chunk-1": "direct",
+        "os_sample.txt-page-unknown-chunk-3": "related",
+        "os_sample.txt-page-unknown-chunk-0": "related",
+        "os_sample.txt-page-unknown-chunk-2": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-16-chunk-17": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-29-chunk-28": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-33-chunk-32": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-47-chunk-46": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-7-chunk-6": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-23-chunk-22": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-11-chunk-10": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-37-chunk-36": "irrelevant",
+        "os_sample.txt-page-unknown-chunk-4": "related"
+      },
+      "notes": "Long processes may wait indefinitely: starvation."
+    },
+    "baseline_cases__sjf_all": {
+      "required_units": [
+        {
+          "fact": "SJF selects the shortest estimated CPU burst and ordinary SJF is non-preemptive",
+          "passage_ids": [
+            "os_sample.txt-page-unknown-chunk-1"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "os_sample.txt-page-unknown-chunk-1": "direct",
+        "os_sample.txt-page-unknown-chunk-3": "related",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-3-chunk-2": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-13-chunk-12": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-25-chunk-26": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-24-chunk-25": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-12-chunk-12": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-9-chunk-8": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-28-chunk-27": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-18-chunk-17": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-32-chunk-31": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-17-chunk-16": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-13-chunk-12": "irrelevant"
+      },
+      "notes": "Shortest Job First selects the next process with the shortest estimated CPU burst.; Ordinary SJF is non-preemptive; SRTF is its preemptive variant."
+    },
+    "baseline_cases__sjf_networking": {
+      "required_units": [],
+      "passage_grades": {
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant",
+        "networking summary.pdf-page-5-chunk-6": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-2-chunk-3": "irrelevant",
+        "networking summary.pdf-page-7-chunk-10": "irrelevant",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-5-chunk-7": "irrelevant",
+        "networking summary.pdf-page-7-chunk-9": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "networking summary.pdf-page-10-chunk-14": "irrelevant",
+        "networking summary.pdf-page-1-chunk-1": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "networking summary.pdf-page-8-chunk-12": "irrelevant",
+        "networking summary.pdf-page-3-chunk-4": "irrelevant",
+        "networking summary.pdf-page-6-chunk-8": "irrelevant"
+      },
+      "notes": "Decline: the selected Networking notes do not support an SJF definition."
+    },
+    "baseline_cases__bus_all": {
+      "required_units": [
+        {
+          "fact": "Devices share the central bus cable",
+          "passage_ids": [
+            "networking summary.pdf-page-5-chunk-7",
+            "networking summary.pdf-page-6-chunk-8"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "networking summary.pdf-page-8-chunk-12": "related",
+        "networking summary.pdf-page-7-chunk-11": "related",
+        "networking summary.pdf-page-6-chunk-8": "direct",
+        "networking summary.pdf-page-7-chunk-10": "related",
+        "networking summary.pdf-page-7-chunk-9": "related",
+        "networking summary.pdf-page-5-chunk-7": "direct",
+        "networking summary.pdf-page-5-chunk-6": "related",
+        "networking summary.pdf-page-1-chunk-0": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "networking summary.pdf-page-11-chunk-16": "irrelevant",
+        "networking summary.pdf-page-9-chunk-13": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-15-chunk-14": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-22-chunk-23": "irrelevant",
+        "networking summary.pdf-page-2-chunk-2": "irrelevant",
+        "networking summary.pdf-page-10-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "networking summary.pdf-page-12-chunk-17": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-23-chunk-24": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "irrelevant"
+      },
+      "notes": "Devices share a central cable."
+    },
+    "baseline_cases__unsupported_all": {
+      "required_units": [],
+      "passage_grades": {
+        "Introduction to Operating Systems.pdf-page-2-chunk-1": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-27-chunk-28": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-10": "irrelevant",
+        "networking summary.pdf-page-7-chunk-11": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-11-chunk-11": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-3-chunk-2": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-15": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-4-chunk-3": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-9-chunk-8": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-20-chunk-21": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-12-chunk-12": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-5-chunk-4": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-14-chunk-14": "irrelevant",
+        "OS lecture 2 - System Services25-1.pdf-page-16-chunk-15": "irrelevant",
+        "networking summary.pdf-page-4-chunk-5": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-22-chunk-23": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-23-chunk-24": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-7-chunk-6": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-13-chunk-12": "irrelevant",
+        "Introduction to Operating Systems.pdf-page-10-chunk-9": "irrelevant"
+      },
+      "notes": "Explicitly state that the selected notes do not support an answer."
+    },
+    "issue_cases__verdi_creator": {
+      "required_units": [
+        {
+          "fact": "Notes name Donizetti/Bellini as early creators and Verdi/Puccini as influenced by the style",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-10-chunk-9": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-5-chunk-4": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-6-chunk-5": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-2-chunk-1": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-6-chunk-5": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-9-chunk-8": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-3-chunk-2": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-2-chunk-1": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-14-chunk-13": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-2-chunk-1": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-4-chunk-3": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-9-chunk-8": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-15-chunk-14": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-2-chunk-1": "irrelevant"
+      },
+      "notes": "Distinguish being influenced by bel canto from being named an early creator; do not assert Verdi created it."
+    },
+    "issue_cases__puccini_creator": {
+      "required_units": [
+        {
+          "fact": "Notes name Donizetti/Bellini as early creators and Verdi/Puccini as influenced by the style",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-6-chunk-5": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-9-chunk-8": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-7-chunk-6": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-2-chunk-1": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-8-chunk-7": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-3-chunk-2": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-10-chunk-9": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-2-chunk-1": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-6-chunk-5": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-5-chunk-4": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-8-chunk-7": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-9-chunk-8": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-4-chunk-3": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-7-chunk-6": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-5-chunk-4": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-3-chunk-2": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-1-chunk-0": "related"
+      },
+      "notes": "Do not confuse influence with creation."
+    },
+    "issue_cases__wagner_who": {
+      "required_units": [
+        {
+          "fact": "Wagner identity and composer role",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-7-chunk-6": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-8-chunk-7": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-6-chunk-5": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-5-chunk-4": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-11-chunk-10": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-14-chunk-13": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-2-chunk-1": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-12-chunk-11": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-13-chunk-12": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-10-chunk-9": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-9-chunk-8": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-15-chunk-14": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-7-chunk-6": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-3-chunk-2": "related"
+      },
+      "notes": "Explain his identity/role rather than only expanding Richard Wagner."
+    },
+    "issue_cases__wagner_he": {
+      "required_units": [
+        {
+          "fact": "Wagner believed his operas could revolutionize society",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-8-chunk-7": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-14-chunk-13": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-7-chunk-6": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-2-chunk-1": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-5-chunk-4": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-6-chunk-5": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-11-chunk-10": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-12-chunk-11": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-13-chunk-12": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-9-chunk-8": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-15-chunk-14": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-10-chunk-9": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-10-chunk-9": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-19-chunk-18": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-11-chunk-10": "irrelevant"
+      },
+      "notes": "Retain Wagner as the topic and describe beliefs supported by his notes."
+    },
+    "issue_cases__wagner_unique": {
+      "required_units": [
+        {
+          "fact": "At least one supported distinctive Wagner trait or approach",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3",
+            "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-5-chunk-4",
+            "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-6-chunk-5",
+            "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-8-chunk-7"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-8-chunk-7": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-14-chunk-13": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-2-chunk-1": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-7-chunk-6": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-5-chunk-4": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-6-chunk-5": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-11-chunk-10": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-9-chunk-8": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-13-chunk-12": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-12-chunk-11": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-15-chunk-14": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-10-chunk-9": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-9-chunk-8": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-2-chunk-1": "irrelevant"
+      },
+      "notes": "Retain Wagner as topic; answer with supported distinctive characteristics."
+    },
+    "issue_cases__wotan_daughter": {
+      "required_units": [
+        {
+          "fact": "Brunnhilde is Wotan's daughter and leader of the Valkyries",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-12-chunk-11"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-12-chunk-11": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-10-chunk-9": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-8-chunk-7": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-7-chunk-6": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-8-chunk-7": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-9-chunk-8": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-8-chunk-7": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-11-chunk-10": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-13-chunk-12": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-7-chunk-6": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-9-chunk-8": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-15-chunk-14": "irrelevant"
+      },
+      "notes": "Find the notes' father/daughter relationship if present; do not treat a retrieved-source label as proof."
+    },
+    "issue_cases__wotan_father": {
+      "required_units": [
+        {
+          "fact": "Brunnhilde is Wotan's daughter and leader of the Valkyries",
+          "passage_ids": [
+            "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-12-chunk-11"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-12-chunk-11": "direct",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-10-chunk-9": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-8-chunk-7": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-11-chunk-10": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-4-chunk-3": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-7-chunk-6": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-6-chunk-5": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-13-chunk-12": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-7-chunk-6": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-14-chunk-13": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-9-chunk-8": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-5-chunk-4": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH22.pdf-page-8-chunk-7": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH20.pdf-page-8-chunk-7": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-11-chunk-10": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-9-chunk-8": "related",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH23.pdf-page-15-chunk-14": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-3-chunk-2": "irrelevant",
+        "Candelaria_ListeningtoMusic_9e_PPT_CH21.pdf-page-2-chunk-1": "irrelevant"
+      },
+      "notes": "Resolve the reference to the named Valkyrie and use the notes' father relationship if supplied."
+    },
+    "issue_cases__livelock": {
+      "required_units": [
+        {
+          "fact": "Livelock repeatedly attempts failing actions while making no progress, unlike blocked deadlock",
+          "passage_ids": [
+            "OS lecture 7-Deadlocks_25-1.pdf-page-7-chunk-6"
+          ]
+        }
+      ],
+      "passage_grades": {
+        "OS lecture 7-Deadlocks_25-1.pdf-page-7-chunk-6": "direct",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-9-chunk-8": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-8-chunk-7": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-25-chunk-24": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-27-chunk-26": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-26-chunk-25": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-2-chunk-1": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-24-chunk-23": "related",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-36-chunk-35": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-4-chunk-3": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-34-chunk-33": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-18-chunk-17": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-35-chunk-34": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-17-chunk-16": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-19-chunk-18": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-21-chunk-20": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-31-chunk-30": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-30-chunk-29": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-47-chunk-46": "irrelevant",
+        "OS lecture 7-Deadlocks_25-1.pdf-page-20-chunk-19": "irrelevant"
+      },
+      "notes": "Explain what livelock is, not only how to avoid it; avoid confusing it with dynamic locking."
+    }
+  }
+}
